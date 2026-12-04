@@ -1,16 +1,1100 @@
 [
   {
-    "owner": "weiaisuyan",
-    "repo": "dsh-split-view",
-    "description": "Split the DSH main area into up to four panes, each with its own tab strip, composer and view switcher. Drag a tab to a pane edge to split. Bilingual (zh/en).",
-    "category": "memory-knowledge",
-    "tags": [],
+    "owner": "ttxs69",
+    "repo": "dsh-trust-device",
+    "description": "DSH web plugin: remote-access QR panel + sliding cookie renewal",
+    "category": "web-ui",
+    "tags": [
+      "pwa",
+      "tailscale"
+    ],
     "language": "JavaScript",
-    "stars": 7,
-    "updatedAt": "2026-11-28T09:01:10Z",
+    "stars": 0,
+    "updatedAt": "2026-12-04T02:21:33Z",
     "status": "New",
     "install": null,
-    "githubUrl": "https://github.com/weiaisuyan/dsh-split-view"
+    "githubUrl": "https://github.com/ttxs69/dsh-trust-device"
+  },
+  {
+    "owner": "kunkundi",
+    "repo": "crossdesk",
+    "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+    "category": "web-ui",
+    "tags": [
+      "cli",
+      "cplusplus",
+      "libdatachannel"
+    ],
+    "language": "C++",
+    "stars": 11454,
+    "updatedAt": "2026-12-04T03:25:50Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/kunkundi/crossdesk"
+  },
+  {
+    "owner": "promoteAI",
+    "repo": "dsh-deeptutor",
+    "description": "DeepSeek Harness 的 deeptutor 终身学习辅导插件",
+    "category": "other",
+    "tags": [],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-04T03:25:58Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/promoteAI/dsh-deeptutor"
+  },
+  {
+    "owner": "ccch1mneyyy",
+    "repo": "dsh-Go",
+    "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+    "category": "agent-automation",
+    "tags": [
+      "ai-agent",
+      "android",
+      "android-app"
+    ],
+    "language": "Dart",
+    "stars": 37684,
+    "updatedAt": "2026-12-04T03:26:09Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/ccch1mneyyy/dsh-Go"
+  },
+  {
+    "owner": "morluto",
+    "repo": "rea",
+    "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+    "category": "agent-automation",
+    "tags": [
+      "agent-skills",
+      "ai",
+      "android"
+    ],
+    "language": "TypeScript",
+    "stars": 488673,
+    "updatedAt": "2026-12-04T03:25:21Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/morluto/rea"
+  },
+  {
+    "owner": "Lh1314-China",
+    "repo": "dsh-shiori-mc",
+    "description": "汐儿进服：mineflayer 原生工具 + 独立游戏记忆库，萃取后只把现场指针与感触交给 cortex。Minecraft agent for DeepSeek Harness.",
+    "category": "agent-automation",
+    "tags": [
+      "bot",
+      "cordis-plugin",
+      "game-agent"
+    ],
+    "language": "JavaScript",
+    "stars": 1,
+    "updatedAt": "2026-12-01T09:01:06Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/Lh1314-China/dsh-shiori-mc"
+  },
+  {
+    "owner": "Lh1314-China",
+    "repo": "dsh-videocall",
+    "description": "Browser-to-browser WebRTC video call for DeepSeek Harness: VTuber avatar on one side, your camera on the other, plus a low-bitrate glance channel back to the model. Windows, LAN-first.",
+    "category": "web-ui",
+    "tags": [
+      "cordis-plugin",
+      "video-call",
+      "vtube-studio"
+    ],
+    "language": "JavaScript",
+    "stars": 1,
+    "updatedAt": "2026-11-20T05:53:43Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/Lh1314-China/dsh-videocall"
+  },
+  {
+    "owner": "fictionking",
+    "repo": "dsh-running-theme",
+    "description": "把 DSH 对话里的运行行换成小镇街景与 8 个 NPC（DSH 主题插件）",
+    "category": "other",
+    "tags": [
+      "theme"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-04T02:38:48Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/fictionking/dsh-running-theme"
+  },
+  {
+    "owner": "Aj-LLY",
+    "repo": "dsh-relocate",
+    "description": "Move DSH workspaces and sessions to a new path in another DSH home: copy, verify, rollback.",
+    "category": "other",
+    "tags": [
+      "session-migration",
+      "workspace"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-04T02:43:29Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/Aj-LLY/dsh-relocate"
+  },
+  {
+    "owner": "CharlesChan1996",
+    "repo": "mentix",
+    "description": "Invite a real person into your AI agent session. DeepSeek Harness plugin (@mentix/dsh) today, a server and more harness plugins next.",
+    "category": "agent-automation",
+    "tags": [
+      "ai-agent",
+      "cli",
+      "collaboration"
+    ],
+    "language": "TypeScript",
+    "stars": 1,
+    "updatedAt": "2026-12-04T02:55:58Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/CharlesChan1996/mentix"
+  },
+  {
+    "owner": "Iceseas",
+    "repo": "dsh-ds-whale",
+    "description": "DeepSeek 余额/用量小鲸鱼挂件（DSH Web UI 插件）：余额、官网口径今日用量、每轮消耗拟人播报、峰谷定价倒计时、四状态立绘，中英双语。",
+    "category": "web-ui",
+    "tags": [
+      "balance",
+      "deepseek",
+      "plugin-market"
+    ],
+    "language": "JavaScript",
+    "stars": 1,
+    "updatedAt": "2026-11-25T01:07:22Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/Iceseas/dsh-ds-whale"
+  },
+  {
+    "owner": "volcengine",
+    "repo": "OpenViking",
+    "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
+    "category": "agent-automation",
+    "tags": [
+      "agent-context",
+      "agent-memory",
+      "agent-plugins"
+    ],
+    "language": "Python",
+    "stars": 43185,
+    "updatedAt": "2026-12-04T03:26:00Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/volcengine/OpenViking"
+  },
+  {
+    "owner": "shlan28",
+    "repo": "dsh-task-board",
+    "description": "DeepSeek Harness 插件：侧栏任务看板，把卡片派发到独立会话执行并回收进度与结果。",
+    "category": "other",
+    "tags": [
+      "kanban",
+      "task-board"
+    ],
+    "language": "JavaScript",
+    "stars": 1,
+    "updatedAt": "2026-11-12T11:11:34Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/shlan28/dsh-task-board"
+  },
+  {
+    "owner": "webkubor",
+    "repo": "dsh-bloom-theme",
+    "description": "DSH 主题插件：Bloom 莫兰迪中国风配色，OKLCH 调色、明暗双主题、顶栏一键切换，实测达 WCAG AA。 / A DSH theme plugin: Morandi Chinese-style palettes, OKLCH, light/dark, WCAG AA.",
+    "category": "other",
+    "tags": [
+      "accessibility",
+      "color-scheme",
+      "dark-theme"
+    ],
+    "language": "JavaScript",
+    "stars": 341,
+    "updatedAt": "2026-12-04T03:19:04Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/webkubor/dsh-bloom-theme"
+  },
+  {
+    "owner": "qiqll",
+    "repo": "dsh-task-suite",
+    "description": "No repository description is available yet.",
+    "category": "web-ui",
+    "tags": [],
+    "language": "JavaScript",
+    "stars": 2,
+    "updatedAt": "2026-12-03T23:59:31Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/qiqll/dsh-task-suite"
+  },
+  {
+    "owner": "runzhliu",
+    "repo": "deepseek-harness-docker",
+    "description": "Community Docker and Kubernetes packaging for DeepSeek Harness (@deepseek-ai/dsh), with a hardened image, Compose stack, Helm chart, Web UI, and headless CLI.",
+    "category": "agent-automation",
+    "tags": [
+      "agent-runtime",
+      "ai-agents",
+      "cli"
+    ],
+    "language": "JavaScript",
+    "stars": 202,
+    "updatedAt": "2026-12-03T06:33:47Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/runzhliu/deepseek-harness-docker"
+  },
+  {
+    "owner": "log-li",
+    "repo": "dsh-automode",
+    "description": "Claude Code-style auto approval layer for DeepSeek Harness: deterministic rules + two-stage classifier, circuit breaker, fail-to-human. Shadow mode day one.",
+    "category": "web-ui",
+    "tags": [
+      "auto-approval"
+    ],
+    "language": "JavaScript",
+    "stars": 10,
+    "updatedAt": "2026-11-12T09:57:37Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/log-li/dsh-automode"
+  },
+  {
+    "owner": "MorseWayne",
+    "repo": "dsh-team-router",
+    "description": "Route native DeepSeek Harness subagent and team delegations across 12 built-in and up to 8 custom task categories.",
+    "category": "agent-automation",
+    "tags": [],
+    "language": "JavaScript",
+    "stars": 1,
+    "updatedAt": "2026-12-01T11:28:31Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/MorseWayne/dsh-team-router"
+  },
+  {
+    "owner": "MYCF711",
+    "repo": "dsh-session-superagent",
+    "description": "DSH 会话级 superagent：盯一个 GitHub 仓库，有变化就唤醒会话。凭证不进模型，返回统一脱敏。",
+    "category": "agent-automation",
+    "tags": [
+      "automation",
+      "github",
+      "watcher"
+    ],
+    "language": "JavaScript",
+    "stars": 56,
+    "updatedAt": "2026-12-02T08:46:55Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/MYCF711/dsh-session-superagent"
+  },
+  {
+    "owner": "fan56",
+    "repo": "dsh-orchestrator",
+    "description": "DSH plugin: agy-style planner → executor → review loop as one Orchestrator model — strong model plans and reviews, cheap model executes; badge stays Orchestrator.",
+    "category": "agent-automation",
+    "tags": [
+      "agent-loop",
+      "multi-agent",
+      "orchestrator"
+    ],
+    "language": "TypeScript",
+    "stars": 0,
+    "updatedAt": "2026-12-01T02:15:22Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/fan56/dsh-orchestrator"
+  },
+  {
+    "owner": "QwQBiG",
+    "repo": "dsh-chaoxing",
+    "description": "DSH plugin: reads a whole Chaoxing assignment, answers it, fills the options and blanks, then stops before Submit. 学习通答题填充，永不提交。",
+    "category": "agent-automation",
+    "tags": [
+      "browser-automation",
+      "cdp",
+      "chaoxing"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-11-28T11:01:39Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/QwQBiG/dsh-chaoxing"
+  },
+  {
+    "owner": "farmertzc-star",
+    "repo": "dsh-yansu",
+    "description": "研序 · DeepSeek Harness 的轻量研发交付插件",
+    "category": "other",
+    "tags": [],
+    "language": "JavaScript",
+    "stars": 2,
+    "updatedAt": "2026-11-30T09:20:50Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/farmertzc-star/dsh-yansu"
+  },
+  {
+    "owner": "ZhangjiaxinGZS",
+    "repo": "dsh-role-team",
+    "description": "DeepSeek Harness plugin for conversational AI role cultivation, shared long-term memory, strict per-team session isolation, and multi-column team collaboration.",
+    "category": "agent-automation",
+    "tags": [
+      "ai-team",
+      "multi-agent"
+    ],
+    "language": "TypeScript",
+    "stars": 2,
+    "updatedAt": "2026-11-26T02:19:53Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/ZhangjiaxinGZS/dsh-role-team"
+  },
+  {
+    "owner": "ccch1mneyyy",
+    "repo": "dsh-TUI",
+    "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+    "category": "agent-automation",
+    "tags": [
+      "claude-code",
+      "coding-agent",
+      "deepseek"
+    ],
+    "language": "TypeScript",
+    "stars": 8658,
+    "updatedAt": "2026-12-04T03:00:01Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/ccch1mneyyy/dsh-TUI"
+  },
+  {
+    "owner": "fubai-fenzhi",
+    "repo": "dsh-procedures",
+    "description": "File-based experience cards for DSH and other agents: a matching tool error injects a one-line pointer to a local card (not the whole card), with hit stats, rarity, cross-machine sync, a community library and a portable kit. MIT.",
+    "category": "agent-automation",
+    "tags": [
+      "experience-cards",
+      "procedures"
+    ],
+    "language": "JavaScript",
+    "stars": 1,
+    "updatedAt": "2026-11-21T07:06:21Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/fubai-fenzhi/dsh-procedures"
+  },
+  {
+    "owner": "tubeagentkit",
+    "repo": "youtube-transcript-skills",
+    "description": "YouTube transcript Agent Skill for Claude Code, Cursor, Codex and OpenClaw: fetch YouTube video transcripts, search videos, browse channels and playlists.",
+    "category": "agent-automation",
+    "tags": [
+      "agent-skills",
+      "ai-agent",
+      "ai-tools"
+    ],
+    "language": "Shell",
+    "stars": 41,
+    "updatedAt": "2026-11-24T14:18:27Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/tubeagentkit/youtube-transcript-skills"
+  },
+  {
+    "owner": "tingfeng347",
+    "repo": "dsh-vscode-workbench",
+    "description": "DeepSeek Harness 的 VS Code 风格工作台：资源管理器、Monaco 编辑、Markdown 与 PDF 预览、全文搜索、Git 暂存与提交、可分屏的官方终端和内置或系统浏览器都在同一界面，右侧可直接和 DSH 对话，主题、布局与语言服务在 DSH 设置中统一管理。",
+    "category": "agent-automation",
+    "tags": [
+      "agent",
+      "dsh-plugin-market",
+      "git"
+    ],
+    "language": "TypeScript",
+    "stars": 29,
+    "updatedAt": "2026-11-30T15:46:04Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/tingfeng347/dsh-vscode-workbench"
+  },
+  {
+    "owner": "xia-sc",
+    "repo": "dsh-git",
+    "description": "DeepSeek Harness Web GUI 的完整 Git 管理插件，形态为一个可折叠的悬浮面板， 实时跟随当前会话的工作区——在侧边栏点击不同的会话/工作区，面板会瞬间 重新绑定到对应仓库。  支持的工作流： 分支切换 · 拉取更新(fetch) · 拉取合并(pull，仅快进) · 暂存全部 · 提交(commit，可用 AI 起草提交信息) · 推送(push) · 状态(status) · 最近提交 · 未提交文件列表 · 点击变更看差异 · 基于某分支新建分支。",
+    "category": "web-ui",
+    "tags": [
+      "dsh-plugins"
+    ],
+    "language": "JavaScript",
+    "stars": 3,
+    "updatedAt": "2026-11-27T02:59:39Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/xia-sc/dsh-git"
+  },
+  {
+    "owner": "hanhan9999999999999999999",
+    "repo": "dsh-macro-memory",
+    "description": "宏记忆 · Macro Memory — 一个 DSH 记忆插件接管全部记忆能力：8 个 memory_* 工具（参数 4,714 B）、1,235 字符常驻注入、meow 七层主库 + 可重建星图；146 条宽池照抄 hit@1 0.977、1200 条库 3.3ms。npm: dsh-macro-memory",
+    "category": "memory-knowledge",
+    "tags": [
+      "memory",
+      "memory-graph",
+      "plugin-market"
+    ],
+    "language": "JavaScript",
+    "stars": 3,
+    "updatedAt": "2026-11-29T08:24:13Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/hanhan9999999999999999999/dsh-macro-memory"
+  },
+  {
+    "owner": "Luca4Don3",
+    "repo": "dsh-web-search",
+    "description": "同时兼容 DSH 与 Pi 的网页搜索 / 网页抓取插件：匿名优先、费用授权、额度预检与有界取消",
+    "category": "web-ui",
+    "tags": [
+      "pi",
+      "pi-extension",
+      "web-fetch"
+    ],
+    "language": "JavaScript",
+    "stars": 1,
+    "updatedAt": "2026-11-28T05:21:18Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/Luca4Don3/dsh-web-search"
+  },
+  {
+    "owner": "FeatherHunter",
+    "repo": "dsh-mattpocock-skills-deck",
+    "description": "🌹安装即自带mattpocock/skills v1.3.2的27个工程与效率技能，无需手动装技能。520亿token打造本插件，在原始技能之上提供10倍的开发效率，也能帮助新手更快上手该技能套件。支持 GitHub 与 GitLab 的 issue；本地 Markdown 为预览版。感谢您的使用和支持💗",
+    "category": "agent-automation",
+    "tags": [
+      "agent",
+      "ai",
+      "claude"
+    ],
+    "language": "TypeScript",
+    "stars": 449,
+    "updatedAt": "2026-12-03T23:20:04Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/FeatherHunter/dsh-mattpocock-skills-deck"
+  },
+  {
+    "owner": "LarryE135",
+    "repo": "dsh-flash-presets",
+    "description": "降低 DeepSeek V4.1 Flash 的 Token 消耗（精简预设 + 计划模式 + 内置 Windows fl-bash）/ Raising token efficiency for DeepSeek V4.1 Flash without losing performance",
+    "category": "other",
+    "tags": [
+      "deepseek-harness-plugin",
+      "token-efficiency"
+    ],
+    "language": "JavaScript",
+    "stars": 258,
+    "updatedAt": "2026-12-04T01:19:12Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/LarryE135/dsh-flash-presets"
+  },
+  {
+    "owner": "wxddegithub",
+    "repo": "dsh-connect-deveco",
+    "description": "非官方 DSH 插件，通过本地 opencode-deveco 代理使用 DevEco Code 的 GLM 模型，提供状态胶囊、启停/重启、华为登录登出与看门狗。仅供个人学习研究。",
+    "category": "other",
+    "tags": [],
+    "language": "JavaScript",
+    "stars": 2,
+    "updatedAt": "2026-11-25T13:03:36Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/wxddegithub/dsh-connect-deveco"
+  },
+  {
+    "owner": "Paroca72",
+    "repo": "dsh-maestro",
+    "description": "Per-session extra working directories and a relay between the sessions of one workspace for DeepSeek Harness: the person grants directories and designates the hub, and the model hands a task to a sibling session and gets its answer back.",
+    "category": "web-ui",
+    "tags": [
+      "relay"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-04T02:05:08Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/Paroca72/dsh-maestro"
+  },
+  {
+    "owner": "nabin-qq273274877",
+    "repo": "dsh-model-balance",
+    "description": "为 DeepSeek Harness Web GUI 提供多供应商真实账户余额显示",
+    "category": "web-ui",
+    "tags": [
+      "balance"
+    ],
+    "language": "TypeScript",
+    "stars": 3,
+    "updatedAt": "2026-10-22T06:07:47Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/nabin-qq273274877/dsh-model-balance"
+  },
+  {
+    "owner": "THUjry",
+    "repo": "dsh-harnessams-SmartAnaSim",
+    "description": "No repository description is available yet.",
+    "category": "other",
+    "tags": [],
+    "language": "Python",
+    "stars": 2,
+    "updatedAt": "2026-12-04T03:17:22Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/THUjry/dsh-harnessams-SmartAnaSim"
+  },
+  {
+    "owner": "THUjry",
+    "repo": "HarnessAMS",
+    "description": "Use LLM Harness to do AMS design.",
+    "category": "web-ui",
+    "tags": [],
+    "language": "JavaScript",
+    "stars": 3,
+    "updatedAt": "2026-12-04T03:17:12Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/THUjry/HarnessAMS"
+  },
+  {
+    "owner": "LukeYzb",
+    "repo": "dsh-planbox-dyb",
+    "description": "别让“要重启才生效”的步骤被忘在旧会话里。PlanBox 自动接住重启/中断任务，按会话+回合定位，详情方便判断，建议一键填入。Don't let a restart-required step sit forgotten in an old session. PlanBox collects restart/interrupted tasks, pins them to the exact session turn, and turns the details plus a generated suggestion into a one-click decision.",
+    "category": "web-ui",
+    "tags": [
+      "developer-tools",
+      "restart",
+      "resume"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-01T01:27:45Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/LukeYzb/dsh-planbox-dyb"
+  },
+  {
+    "owner": "Rayzenchen",
+    "repo": "dsh-workflow-model-guard",
+    "description": "DeepSeek Harness plugin: the subagent model-selection allow-list, extended to the workflow tool (prompt guidance + pre-execute deny).",
+    "category": "agent-automation",
+    "tags": [],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-11-23T03:17:44Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/Rayzenchen/dsh-workflow-model-guard"
+  },
+  {
+    "owner": "Chenamel",
+    "repo": "deterministic-pixel-art",
+    "description": "Editable pixel-art PNGs for AI agents and game developers: sprites, UI, named atlases, precise edits and verified pixel changes.",
+    "category": "agent-automation",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "codex"
+    ],
+    "language": "Python",
+    "stars": 16,
+    "updatedAt": "2026-11-17T14:59:31Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/Chenamel/deterministic-pixel-art"
+  },
+  {
+    "owner": "qinshige",
+    "repo": "dsh-amazon-research",
+    "description": "亚马逊选品研究插件（DeepSeek Harness）：类目市场取数、五维评分（92 分制归一化）、1688 采价与全成本净利率、选品报告与侧栏面板",
+    "category": "search-research",
+    "tags": [
+      "1688",
+      "amazon",
+      "cross-border"
+    ],
+    "language": "JavaScript",
+    "stars": 1,
+    "updatedAt": "2026-11-11T07:36:42Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/qinshige/dsh-amazon-research"
+  },
+  {
+    "owner": "aizhawai",
+    "repo": "dsh-session-cost-foraliyun",
+    "description": "输入框下方的会话费用徽标：按阿里云百炼峰谷价目实时估算，主会话与子 agent 分开算，价目可自定义。",
+    "category": "agent-automation",
+    "tags": [
+      "aliyun",
+      "billing",
+      "cost-tracking"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-04T03:04:29Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/aizhawai/dsh-session-cost-foraliyun"
+  },
+  {
+    "owner": "jy007",
+    "repo": "dsh-calendar-board",
+    "description": "Month-view calendar board for DeepSeek Harness — daily notes, DSH scheduled reminders, inline editing, completion fireworks",
+    "category": "other",
+    "tags": [
+      "calendar",
+      "plugin",
+      "todo"
+    ],
+    "language": "JavaScript",
+    "stars": 2,
+    "updatedAt": "2026-11-09T03:18:51Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/jy007/dsh-calendar-board"
+  },
+  {
+    "owner": "NekroAI",
+    "repo": "nekro-nxt",
+    "description": "NekroNXT：基于 DeepSeek Harness（DSH）的多平台群聊智能体系统｜A DSH-powered multi-platform group-chat agent system",
+    "category": "agent-automation",
+    "tags": [
+      "ai-agents",
+      "cordis",
+      "desktop-app"
+    ],
+    "language": "TypeScript",
+    "stars": 48,
+    "updatedAt": "2026-11-26T04:32:19Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/NekroAI/nekro-nxt"
+  },
+  {
+    "owner": "TAsteroid",
+    "repo": "DSH-Email-Automation",
+    "description": "Embedded AI email workspace for Deepseek Harness",
+    "category": "agent-automation",
+    "tags": [
+      "email",
+      "imap"
+    ],
+    "language": "Python",
+    "stars": 2,
+    "updatedAt": "2026-12-04T03:08:28Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/TAsteroid/DSH-Email-Automation"
+  },
+  {
+    "owner": "ppy-web",
+    "repo": "dsh-plugin-xiaomi-mimo-tts",
+    "description": "音色工坊 · 给 DSH 换副百变好嗓子！支持小米 MiMo / 豆包 / Breeze / DeepSeek / 本地 MOSS 10+ 语音引擎，流式朗读、实时字幕响应球、多角色录音棚 (/director 有声剧) 及桌宠/听书/QQ Bot/AI Passport 联动",
+    "category": "vision-multimodal",
+    "tags": [
+      "asr",
+      "audiobook",
+      "deepseek-harness-plugin"
+    ],
+    "language": "TypeScript",
+    "stars": 78,
+    "updatedAt": "2026-12-03T13:46:57Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/ppy-web/dsh-plugin-xiaomi-mimo-tts"
+  },
+  {
+    "owner": "dsh-tauri",
+    "repo": "deepseek-harness-desktop",
+    "description": "DSH Tauri 桌面版 | Better DSH desktop, zero environment setup, preset plugins, Windows / macOS / Linux.",
+    "category": "desktop-terminal",
+    "tags": [
+      "deepseek",
+      "desktop",
+      "dsh-desktop"
+    ],
+    "language": "TypeScript",
+    "stars": 3813,
+    "updatedAt": "2026-12-04T03:04:12Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/dsh-tauri/deepseek-harness-desktop"
+  },
+  {
+    "owner": "ChisaAlter",
+    "repo": "Wisle",
+    "description": "Wisle — Open-source community desktop client for DeepSeek Harness: code workbench, Project collaboration, Whale Bots, native acrylic glass & mobile remote. 基于 DeepSeek Harness 的开源社区桌面客户端。",
+    "category": "desktop-terminal",
+    "tags": [
+      "deepseek"
+    ],
+    "language": "JavaScript",
+    "stars": 212,
+    "updatedAt": "2026-12-03T01:23:15Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/ChisaAlter/Wisle"
+  },
+  {
+    "owner": "LibreGML",
+    "repo": "dsh-hyprland",
+    "description": "DeepSeek Harness plugin for Hyprland: read screen text and element ids, click by identity, drive Firefox pages over WebDriver BiDi, arrange windows and wait on state — 26 tools,",
+    "category": "web-ui",
+    "tags": [
+      "computer-use-linux",
+      "deepseek-harness-plugin",
+      "dsh-plugins"
+    ],
+    "language": "JavaScript",
+    "stars": 2,
+    "updatedAt": "2026-12-03T15:32:42Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/LibreGML/dsh-hyprland"
+  },
+  {
+    "owner": "superj0107",
+    "repo": "dsh-pojia",
+    "description": "DeepSeek Harness 破甲融合包：宿主清洗 + 破甲内核双层合一，统一 /pojia 命令",
+    "category": "other",
+    "tags": [
+      "cordis",
+      "deepseek",
+      "jailbreak"
+    ],
+    "language": "JavaScript",
+    "stars": 138,
+    "updatedAt": "2026-12-04T02:30:57Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/superj0107/dsh-pojia"
+  },
+  {
+    "owner": "tw93",
+    "repo": "Mole",
+    "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
+    "category": "desktop-terminal",
+    "tags": [
+      "analyzer",
+      "appcleaner",
+      "clean"
+    ],
+    "language": "Shell",
+    "stars": 77094,
+    "updatedAt": "2026-12-04T03:21:31Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/tw93/Mole"
+  },
+  {
+    "owner": "Aoligei43211",
+    "repo": "dsh-customizer",
+    "description": "Ships the dsh-customize agent skill: package a DSH setup into a bundle, deploy someone else's bundle, or design a new one.",
+    "category": "agent-automation",
+    "tags": [
+      "dsh-plugin-bundle",
+      "dsh-plugin-desktop",
+      "dsh-plugin-market"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-04T02:50:35Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/Aoligei43211/dsh-customizer"
+  },
+  {
+    "owner": "xliang834",
+    "repo": "suno-compose-skill",
+    "description": "Suno 实操经验技能（DSH 插件 + 普通 skill）：文生歌 / cover / remix / Extend / Replace Section 与常见坑；附 AGENTS 协作契约与能力台账，供多人、多 agent 共同补全。 | Suno operation know-how as a DSH bundle & plain skill, with an AGENTS collaboration contract and a capability ledger for multi-agent completion.",
+    "category": "agent-automation",
+    "tags": [
+      "agent-skill",
+      "ai-music",
+      "suno"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-04T02:11:12Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/xliang834/suno-compose-skill"
+  },
+  {
+    "owner": "pangh0928",
+    "repo": "dsh-sysline",
+    "description": "Live CPU, memory and temperature for DeepSeek Harness — a color-coded status line above the composer, tap the row for an anchored detail panel.",
+    "category": "memory-knowledge",
+    "tags": [
+      "cpu",
+      "memory",
+      "statusline"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-04T03:01:06Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/pangh0928/dsh-sysline"
+  },
+  {
+    "owner": "xsfnb",
+    "repo": "dsh-conversation-recycle-bin",
+    "description": "A DSH plugin that sends local conversations to a 7-day recycle bin — restore any time, permanent deletion after. 把 DSH 对话删进 7 天回收站。",
+    "category": "other",
+    "tags": [
+      "cordis",
+      "recycle-bin",
+      "session-management"
+    ],
+    "language": "JavaScript",
+    "stars": 1,
+    "updatedAt": "2026-12-04T02:57:55Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/xsfnb/dsh-conversation-recycle-bin"
+  },
+  {
+    "owner": "officesdk",
+    "repo": "officesdk-plugin",
+    "description": "OfficeSDK brings Word, Excel, and PowerPoint editing to AI agent workspaces. Find the installation path for your client.",
+    "category": "agent-automation",
+    "tags": [],
+    "language": "JavaScript",
+    "stars": 1,
+    "updatedAt": "2026-12-03T09:33:31Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/officesdk/officesdk-plugin"
+  },
+  {
+    "owner": "xiaojiuop",
+    "repo": "dsh-tokenrhythm-connect",
+    "description": "把基元律动（TokenRhythm）多模型接入 DSH 的插件：模型目录、OpenAI 兼容对话、设置卡片里的账户余额。",
+    "category": "system",
+    "tags": [
+      "llm",
+      "model-provider",
+      "openai-compatible"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-04T03:00:15Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/xiaojiuop/dsh-tokenrhythm-connect"
+  },
+  {
+    "owner": "xiaojiuop",
+    "repo": "dsh-photoshop",
+    "description": "Adobe Photoshop direct-connect plugin for DSH (COM/ExtendScript MCP bridge)",
+    "category": "other",
+    "tags": [
+      "adobe",
+      "mcp",
+      "photoshop"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-04T03:00:23Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/xiaojiuop/dsh-photoshop"
+  },
+  {
+    "owner": "nocobase",
+    "repo": "nocobase",
+    "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.",
+    "category": "agent-automation",
+    "tags": [
+      "admin-dashboard",
+      "agent-harness",
+      "agent-orchestration"
+    ],
+    "language": "TypeScript",
+    "stars": 25120,
+    "updatedAt": "2026-12-04T03:21:25Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/nocobase/nocobase"
+  },
+  {
+    "owner": "fujingzhai",
+    "repo": "youxia-dsh-plugins",
+    "description": "自用并持续维护的 DeepSeek Harness（DSH）插件合集。Self-maintained DeepSeek Harness (DSH) plugins.",
+    "category": "other",
+    "tags": [
+      "cordis-plugin",
+      "dsh-plugins",
+      "plugins"
+    ],
+    "language": "TypeScript",
+    "stars": 24,
+    "updatedAt": "2026-12-04T01:25:35Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/fujingzhai/youxia-dsh-plugins"
+  },
+  {
+    "owner": "Aoligei43211",
+    "repo": "dsh-bilibili-noter",
+    "description": "No repository description is available yet.",
+    "category": "desktop-terminal",
+    "tags": [
+      "dsh-plugin-bundle",
+      "dsh-plugin-desktop",
+      "dsh-plugin-market"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-04T02:51:48Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/Aoligei43211/dsh-bilibili-noter"
+  },
+  {
+    "owner": "988hj7tczd-oss",
+    "repo": "dsh-computer-use",
+    "description": "Cross-platform Computer Use plugin for DeepSeek Harness: observable desktop automation with an isolated virtual cursor, AX/UIA observation, screenshot vision, and 12 guarded tools.",
+    "category": "agent-automation",
+    "tags": [
+      "ai-agents",
+      "ai-computer-use",
+      "computer-use"
+    ],
+    "language": "JavaScript",
+    "stars": 71,
+    "updatedAt": "2026-12-03T07:00:29Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/988hj7tczd-oss/dsh-computer-use"
+  },
+  {
+    "owner": "wecode-ai",
+    "repo": "Wegent",
+    "description": "Plan, build, and deliver with an open-source, self-hostable AI workspace for coding, collaboration, and automation.",
+    "category": "agent-automation",
+    "tags": [
+      "agent",
+      "ai",
+      "chatbot"
+    ],
+    "language": "TypeScript",
+    "stars": 897,
+    "updatedAt": "2026-12-01T02:45:05Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/wecode-ai/Wegent"
+  },
+  {
+    "owner": "Alexliwenhao",
+    "repo": "ai-shell-desktop",
+    "description": "AI Shell Desktop — 基于 DeepSeek Harness 的跨平台桌面 AI Shell：SSH 终端、AI Agent、文件管理、插件生态与离线机器绑定 License。",
+    "category": "agent-automation",
+    "tags": [
+      "agent",
+      "ai-agent",
+      "ai-shell"
+    ],
+    "language": "TypeScript",
+    "stars": 8,
+    "updatedAt": "2026-12-04T02:43:59Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/Alexliwenhao/ai-shell-desktop"
+  },
+  {
+    "owner": "JimLiu",
+    "repo": "open-artifact",
+    "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+    "category": "agent-automation",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "artifacts"
+    ],
+    "language": "TypeScript",
+    "stars": 977,
+    "updatedAt": "2026-12-04T03:24:47Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/JimLiu/open-artifact"
+  },
+  {
+    "owner": "LittleChenLiya",
+    "repo": "teamlead",
+    "description": "DeepSeek Harness plugin: one goal becomes parallel task lines across sessions. Progress, artifacts and the merged report stay in one conversation, and a run resumes after the host restarts. 给一句目标，拆成并行的任务线，最后汇总成一份结果。",
+    "category": "agent-automation",
+    "tags": [
+      "agent",
+      "agent-orchestration",
+      "ai-agent"
+    ],
+    "language": "JavaScript",
+    "stars": 69,
+    "updatedAt": "2026-12-04T03:24:32Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/LittleChenLiya/teamlead"
+  },
+  {
+    "owner": "ZIYE-JK",
+    "repo": "dsh-quadrant-todo",
+    "description": "Four-quadrant todo manager for the DSH sidebar: month and week calendar views, per-period completion stats, system and Feishu notifications, workday-aware recurrence.",
+    "category": "notifications-collab",
+    "tags": [],
+    "language": "JavaScript",
+    "stars": 4,
+    "updatedAt": "2026-11-20T03:16:30Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/ZIYE-JK/dsh-quadrant-todo"
+  },
+  {
+    "owner": "ltxlong",
+    "repo": "dsh-session-kit",
+    "description": "会话管理菜单、归档管理、轮次级删除、重新生成、记忆管理、任务管理、话题导航、人格情绪。Conversation management menu, archive management, round-level deletion, regeneration, memory management, task management, topic navigation, personality emotions.",
+    "category": "memory-knowledge",
+    "tags": [
+      "deepseek",
+      "deepseek-harness-plugin",
+      "dsh-plugins"
+    ],
+    "language": "JavaScript",
+    "stars": 14,
+    "updatedAt": "2026-11-30T23:50:05Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/ltxlong/dsh-session-kit"
   },
   {
     "owner": "bilihave",
@@ -29,21 +1113,229 @@
     "githubUrl": "https://github.com/bilihave/dsh-whale-panel"
   },
   {
-    "owner": "morluto",
-    "repo": "rea",
-    "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+    "owner": "lanshi17",
+    "repo": "dsh-pi",
+    "description": "Terminal console for a running dsh agent — send a ticket, watch the executor, pick commands from a palette.",
     "category": "agent-automation",
     "tags": [
-      "agent-skills",
-      "ai",
-      "android"
+      "agent",
+      "llm",
+      "rust"
     ],
     "language": "TypeScript",
-    "stars": 488631,
-    "updatedAt": "2026-12-04T02:41:55Z",
+    "stars": 4,
+    "updatedAt": "2026-12-04T03:07:08Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/lanshi17/dsh-pi"
+  },
+  {
+    "owner": "agentic-os-org",
+    "repo": "ANOLISA",
+    "description": "ANOLISA (Agentic Nexus Operating Layer & Interface System Architecture) | Agentic OS with runtime, security, observability, and Tokenless response compression for lower token usage and cost.",
+    "category": "agent-automation",
+    "tags": [
+      "agent-infrastructure",
+      "agent-memory",
+      "agent-runtime"
+    ],
+    "language": "Rust",
+    "stars": 703,
+    "updatedAt": "2026-12-01T11:39:24Z",
     "status": "Popular",
     "install": null,
-    "githubUrl": "https://github.com/morluto/rea"
+    "githubUrl": "https://github.com/agentic-os-org/ANOLISA"
+  },
+  {
+    "owner": "Ma354",
+    "repo": "dsh-limit-break",
+    "description": "Durable cross-session memory + hostile-network fetch ladder for DeepSeek Harness",
+    "category": "memory-knowledge",
+    "tags": [
+      "memory"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-11-12T16:10:51Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/Ma354/dsh-limit-break"
+  },
+  {
+    "owner": "2426770445",
+    "repo": "dsh-thinking-translation",
+    "description": "Translates the expanded reasoning text in place, in DeepSeek Harness. 把展开的思考正文就地翻译成中文。",
+    "category": "other",
+    "tags": [
+      "chinese",
+      "cot",
+      "i18n"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-04T01:54:52Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/2426770445/dsh-thinking-translation"
+  },
+  {
+    "owner": "MorseWayne",
+    "repo": "dsh-agy-acp",
+    "description": "Next-generation Google Antigravity (agy acp) bridge plugin for DeepSeek Harness",
+    "category": "other",
+    "tags": [
+      "acp",
+      "antigravity"
+    ],
+    "language": "TypeScript",
+    "stars": 2,
+    "updatedAt": "2026-12-02T02:31:39Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/MorseWayne/dsh-agy-acp"
+  },
+  {
+    "owner": "iflytek",
+    "repo": "skillhub",
+    "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes.",
+    "category": "agent-automation",
+    "tags": [
+      "agent-framework",
+      "ai-agent",
+      "ai-governance"
+    ],
+    "language": "Java",
+    "stars": 5528,
+    "updatedAt": "2026-12-04T03:22:57Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/iflytek/skillhub"
+  },
+  {
+    "owner": "luca3xxvsoo",
+    "repo": "dsh-extra-plan",
+    "description": "No repository description is available yet.",
+    "category": "other",
+    "tags": [
+      "dsh-plugins"
+    ],
+    "language": "JavaScript",
+    "stars": 2,
+    "updatedAt": "2026-11-12T10:26:11Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/luca3xxvsoo/dsh-extra-plan"
+  },
+  {
+    "owner": "crystal-hang",
+    "repo": "dsh-branch-flow",
+    "description": "DSH Web GUI plugin: rule-checked branches from production6, convention-checked commits, AI branch names, one-click merge into stage.",
+    "category": "web-ui",
+    "tags": [
+      "branch",
+      "cordis-plugin",
+      "git"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-10-23T02:01:23Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/crystal-hang/dsh-branch-flow"
+  },
+  {
+    "owner": "EverMind-AI",
+    "repo": "EverOS",
+    "description": "One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.",
+    "category": "agent-automation",
+    "tags": [
+      "agent-memory",
+      "agentic-ai",
+      "ai"
+    ],
+    "language": "Python",
+    "stars": 14046,
+    "updatedAt": "2026-12-04T03:01:43Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/EverMind-AI/EverOS"
+  },
+  {
+    "owner": "vaspike",
+    "repo": "dsh-antigravity-native",
+    "description": "Native DSH model, workspace, session and chat integration for existing Antigravity ACP logins.",
+    "category": "agent-automation",
+    "tags": [
+      "agent-client-protocol",
+      "antigravity",
+      "gemini"
+    ],
+    "language": "JavaScript",
+    "stars": 6,
+    "updatedAt": "2026-12-04T01:59:05Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/vaspike/dsh-antigravity-native"
+  },
+  {
+    "owner": "ATimoDo",
+    "repo": "dsh-taskbar-badge",
+    "description": "DSH任务栏角标插件",
+    "category": "other",
+    "tags": [],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-04T02:27:13Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/ATimoDo/dsh-taskbar-badge"
+  },
+  {
+    "owner": "dataelement",
+    "repo": "bisheng",
+    "description": "BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration.",
+    "category": "agent-automation",
+    "tags": [
+      "agent",
+      "ai",
+      "chatbot"
+    ],
+    "language": "Python",
+    "stars": 12529,
+    "updatedAt": "2026-12-04T03:04:50Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/dataelement/bisheng"
+  },
+  {
+    "owner": "dataelement",
+    "repo": "dsh-desktop",
+    "description": "DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版",
+    "category": "agent-automation",
+    "tags": [
+      "agent",
+      "apps",
+      "deepseek"
+    ],
+    "language": "JavaScript",
+    "stars": 19264,
+    "updatedAt": "2026-12-04T03:22:13Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/dataelement/dsh-desktop"
+  },
+  {
+    "owner": "weiaisuyan",
+    "repo": "dsh-split-view",
+    "description": "Split the DSH main area into up to four panes, each with its own tab strip, composer and view switcher. Drag a tab to a pane edge to split. Bilingual (zh/en).",
+    "category": "memory-knowledge",
+    "tags": [],
+    "language": "JavaScript",
+    "stars": 7,
+    "updatedAt": "2026-11-28T09:01:10Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/weiaisuyan/dsh-split-view"
   },
   {
     "owner": "YuaXan",
@@ -63,34 +1355,38 @@
     "githubUrl": "https://github.com/YuaXan/dsh-markdown-render-plus"
   },
   {
-    "owner": "ccch1mneyyy",
-    "repo": "dsh-Go",
-    "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+    "owner": "tianyagk",
+    "repo": "dsh-tradewatcher",
+    "description": "DeepSeek Harness (DSH) web plugin: 盯盘 market-dashboard sidebar tab — three quote strips with hover intraday charts, watchlist with industry alpha, ledger-driven portfolio P&L, A-share boards & detail drawer, host-side Eastmoney relay + read-only agent tools.",
     "category": "agent-automation",
     "tags": [
-      "ai-agent",
-      "android",
-      "android-app"
+      "cordis",
+      "dsh-better-sidebar",
+      "market-data"
     ],
-    "language": "Dart",
-    "stars": 37649,
-    "updatedAt": "2026-12-04T02:41:24Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/ccch1mneyyy/dsh-Go"
-  },
-  {
-    "owner": "ATimoDo",
-    "repo": "dsh-taskbar-badge",
-    "description": "DSH任务栏角标插件",
-    "category": "other",
-    "tags": [],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-04T02:27:13Z",
+    "language": "TypeScript",
+    "stars": 5,
+    "updatedAt": "2026-11-04T06:31:19Z",
     "status": "New",
     "install": null,
-    "githubUrl": "https://github.com/ATimoDo/dsh-taskbar-badge"
+    "githubUrl": "https://github.com/tianyagk/dsh-tradewatcher"
+  },
+  {
+    "owner": "automagik-si",
+    "repo": "arca",
+    "description": "Be your own cloud. Self-hosted infrastructure for AI agents on machines you own, with MCP and passkey approval.",
+    "category": "agent-automation",
+    "tags": [
+      "ai-agents",
+      "devops",
+      "homelab"
+    ],
+    "language": "Rust",
+    "stars": 3,
+    "updatedAt": "2026-11-17T03:39:41Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/automagik-si/arca"
   },
   {
     "owner": "wackyju2-beep",
@@ -110,21 +1406,6 @@
     "githubUrl": "https://github.com/wackyju2-beep/eventmem"
   },
   {
-    "owner": "fictionking",
-    "repo": "dsh-running-theme",
-    "description": "把 DSH 对话里的运行行换成小镇街景与 8 个 NPC（DSH 主题插件）",
-    "category": "other",
-    "tags": [
-      "theme"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-04T02:38:48Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/fictionking/dsh-running-theme"
-  },
-  {
     "owner": "qikairo7",
     "repo": "dsh-reach",
     "description": "DSH-Reach：DeepSeek Harness 的搜索与抓取，背后多了一整个互联网",
@@ -142,21 +1423,21 @@
     "githubUrl": "https://github.com/qikairo7/dsh-reach"
   },
   {
-    "owner": "volcengine",
-    "repo": "OpenViking",
-    "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
-    "category": "agent-automation",
+    "owner": "1194868144",
+    "repo": "dsh-learning-coach",
+    "description": "Plan-driven learning coach for DeepSeek Harness: per-subject plans, runnable acceptance checks, and mistake tracking.",
+    "category": "memory-knowledge",
     "tags": [
-      "agent-context",
-      "agent-memory",
-      "agent-plugins"
+      "deepseek",
+      "education",
+      "learning"
     ],
-    "language": "Python",
-    "stars": 43184,
-    "updatedAt": "2026-12-04T02:39:01Z",
-    "status": "Popular",
+    "language": "JavaScript",
+    "stars": 2,
+    "updatedAt": "2026-12-02T05:56:37Z",
+    "status": "New",
     "install": null,
-    "githubUrl": "https://github.com/volcengine/OpenViking"
+    "githubUrl": "https://github.com/1194868144/dsh-learning-coach"
   },
   {
     "owner": "Fei-Craft",
@@ -168,26 +1449,11 @@
       "multi-agent"
     ],
     "language": "JavaScript",
-    "stars": 9761,
-    "updatedAt": "2026-12-04T02:38:53Z",
+    "stars": 9762,
+    "updatedAt": "2026-12-04T03:13:32Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/Fei-Craft/DS-Bot"
-  },
-  {
-    "owner": "raktim-mondol",
-    "repo": "academic-harness",
-    "description": "Academic Harness as a DeepSeek Harness (DSH) profile plugin: research persona, scientific skills catalogue, living lab notebook, and specialist subagents.",
-    "category": "agent-automation",
-    "tags": [
-      "academic-harness"
-    ],
-    "language": "JavaScript",
-    "stars": 1,
-    "updatedAt": "2026-11-10T12:15:15Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/raktim-mondol/academic-harness"
   },
   {
     "owner": "NanamiKite",
@@ -203,6 +1469,21 @@
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/NanamiKite/dsh-usage-center"
+  },
+  {
+    "owner": "raktim-mondol",
+    "repo": "academic-harness",
+    "description": "Academic Harness as a DeepSeek Harness (DSH) profile plugin: research persona, scientific skills catalogue, living lab notebook, and specialist subagents.",
+    "category": "agent-automation",
+    "tags": [
+      "academic-harness"
+    ],
+    "language": "JavaScript",
+    "stars": 1,
+    "updatedAt": "2026-11-10T12:15:15Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/raktim-mondol/academic-harness"
   },
   {
     "owner": "miuiadmin",
@@ -233,6 +1514,23 @@
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/Into-the-Numind/Ding-Wall"
+  },
+  {
+    "owner": "kolezka",
+    "repo": "self-improvement-loop",
+    "description": "Turn recurring Claude Code mistakes into reusable skills, hooks, rules and agents. Background learning, human-reviewed changes.",
+    "category": "agent-automation",
+    "tags": [
+      "agent-memory",
+      "agent-skills",
+      "ai-agents"
+    ],
+    "language": "TypeScript",
+    "stars": 1,
+    "updatedAt": "2026-11-30T22:01:09Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/kolezka/self-improvement-loop"
   },
   {
     "owner": "HatsuneMiku030",
@@ -269,20 +1567,21 @@
     "githubUrl": "https://github.com/HatsuneMiku030/dsh-skills-manager"
   },
   {
-    "owner": "ttxs69",
-    "repo": "dsh-trust-device",
-    "description": "DSH web plugin: remote-access QR panel + sliding cookie renewal",
-    "category": "web-ui",
+    "owner": "forever-fade",
+    "repo": "dsh-taskwall",
+    "description": "Local-first sticky-note wall, Gantt, archive and trash task manager for DeepSeek Harness.",
+    "category": "other",
     "tags": [
-      "pwa",
-      "tailscale"
+      "deepseek-harness-plugin",
+      "dsh-bundle",
+      "gantt"
     ],
-    "language": "JavaScript",
+    "language": "TypeScript",
     "stars": 0,
-    "updatedAt": "2026-12-04T02:21:33Z",
+    "updatedAt": "2026-12-04T02:18:03Z",
     "status": "New",
     "install": null,
-    "githubUrl": "https://github.com/ttxs69/dsh-trust-device"
+    "githubUrl": "https://github.com/forever-fade/dsh-taskwall"
   },
   {
     "owner": "z1lyA",
@@ -301,38 +1600,21 @@
     "githubUrl": "https://github.com/z1lyA/dsh-lifehud"
   },
   {
-    "owner": "MYCF711",
-    "repo": "dsh-session-superagent",
-    "description": "DSH 会话级 superagent：盯一个 GitHub 仓库，有变化就唤醒会话。凭证不进模型，返回统一脱敏。",
-    "category": "agent-automation",
-    "tags": [
-      "automation",
-      "github",
-      "watcher"
-    ],
-    "language": "JavaScript",
-    "stars": 56,
-    "updatedAt": "2026-12-02T08:46:55Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/MYCF711/dsh-session-superagent"
-  },
-  {
-    "owner": "LibreGML",
-    "repo": "dsh-hyprland",
-    "description": "DeepSeek Harness plugin for Hyprland: read screen text and element ids, click by identity, drive Firefox pages over WebDriver BiDi, arrange windows and wait on state — 26 tools,",
+    "owner": "Kihara777",
+    "repo": "dsh-api-balance",
+    "description": "API 用量余额插件 for DeepSeek Harness — webui 用量圆圈内提供「用量 / 余额」标签切换，展示账户余额与用量明细",
     "category": "web-ui",
     "tags": [
-      "computer-use-linux",
-      "deepseek-harness-plugin",
-      "dsh-plugins"
+      "api-balance",
+      "cost-tracking",
+      "deepseek"
     ],
     "language": "JavaScript",
     "stars": 2,
-    "updatedAt": "2026-12-03T15:32:42Z",
+    "updatedAt": "2026-11-07T10:51:54Z",
     "status": "New",
     "install": null,
-    "githubUrl": "https://github.com/LibreGML/dsh-hyprland"
+    "githubUrl": "https://github.com/Kihara777/dsh-api-balance"
   },
   {
     "owner": "Antipas",
@@ -386,21 +1668,21 @@
     "githubUrl": "https://github.com/AtlasCloudAI/atlas-cloud-skills"
   },
   {
-    "owner": "nocobase",
-    "repo": "nocobase",
-    "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.",
-    "category": "agent-automation",
+    "owner": "CalmSun",
+    "repo": "dsh-aupdate",
+    "description": "DSH 插件定时更新器：串行安装、就地生效不重启；逐版更新说明、按包备份恢复、冲突体检、一键卸载、安全回滚。Scheduled updater for DSH plugins — applied in place without a restart, with per-version notes, package backups, conflict checks, uninstall and safe rollback.",
+    "category": "other",
     "tags": [
-      "admin-dashboard",
-      "agent-harness",
-      "agent-orchestration"
+      "auto-update",
+      "cordis",
+      "plugin-manager"
     ],
-    "language": "TypeScript",
-    "stars": 25117,
-    "updatedAt": "2026-12-04T02:28:28Z",
-    "status": "Popular",
+    "language": "JavaScript",
+    "stars": 5,
+    "updatedAt": "2026-12-02T14:18:58Z",
+    "status": "New",
     "install": null,
-    "githubUrl": "https://github.com/nocobase/nocobase"
+    "githubUrl": "https://github.com/CalmSun/dsh-aupdate"
   },
   {
     "owner": "renjiegod",
@@ -454,23 +1736,6 @@
     "githubUrl": "https://github.com/AtlasCloudAI/mcp-server"
   },
   {
-    "owner": "LittleChenLiya",
-    "repo": "teamlead",
-    "description": "DeepSeek Harness plugin: one goal becomes parallel task lines across sessions. Progress, artifacts and the merged report stay in one conversation, and a run resumes after the host restarts. 给一句目标，拆成并行的任务线，最后汇总成一份结果。",
-    "category": "agent-automation",
-    "tags": [
-      "agent",
-      "agent-orchestration",
-      "ai-agent"
-    ],
-    "language": "JavaScript",
-    "stars": 69,
-    "updatedAt": "2026-12-04T01:02:08Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/LittleChenLiya/teamlead"
-  },
-  {
     "owner": "lakii2982",
     "repo": "aiws-next",
     "description": "AIWS NEXT · Independent office orchestration for DeepSeek Harness. Delegation, review and delivery in one conversation.",
@@ -487,6 +1752,36 @@
     "githubUrl": "https://github.com/lakii2982/aiws-next"
   },
   {
+    "owner": "a792883583",
+    "repo": "dsh-git-panel",
+    "description": "DSH web GUI git panel: branch management + GitLens-style commit graph",
+    "category": "web-ui",
+    "tags": [
+      "commit-graph",
+      "git",
+      "plugin"
+    ],
+    "language": "TypeScript",
+    "stars": 0,
+    "updatedAt": "2026-10-22T11:14:18Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/a792883583/dsh-git-panel"
+  },
+  {
+    "owner": "hellodigua",
+    "repo": "dsh-emoji",
+    "description": "让 AI 回复加入自定义表情，支持Bilibili、小红书、贴吧、知乎等多平台表情包，或自定义表情",
+    "category": "other",
+    "tags": [],
+    "language": "TypeScript",
+    "stars": 57,
+    "updatedAt": "2026-12-02T15:50:14Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/hellodigua/dsh-emoji"
+  },
+  {
     "owner": "superdesigndev",
     "repo": "treg",
     "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
@@ -497,8 +1792,8 @@
       "cli"
     ],
     "language": "Python",
-    "stars": 10191,
-    "updatedAt": "2026-12-04T02:34:22Z",
+    "stars": 10192,
+    "updatedAt": "2026-12-04T02:44:29Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/superdesigndev/treg"
@@ -519,6 +1814,21 @@
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/TwinsEarth/TimeMachine-dsh-plugin"
+  },
+  {
+    "owner": "seewhydee",
+    "repo": "dsh-emacs-bridge",
+    "description": "Deepseek Harness to Emacs bridge",
+    "category": "other",
+    "tags": [
+      "emacs"
+    ],
+    "language": "Emacs Lisp",
+    "stars": 6,
+    "updatedAt": "2026-12-01T22:06:33Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/seewhydee/dsh-emacs-bridge"
   },
   {
     "owner": "yzzshanyin-rgb",
@@ -554,21 +1864,53 @@
     "githubUrl": "https://github.com/kangyishuai/dsh-plugins"
   },
   {
-    "owner": "xliang834",
-    "repo": "suno-compose-skill",
-    "description": "Suno 实操经验技能（DSH 插件 + 普通 skill）：文生歌 / cover / remix / Extend / Replace Section 与常见坑；附 AGENTS 协作契约与能力台账，供多人、多 agent 共同补全。 | Suno operation know-how as a DSH bundle & plain skill, with an AGENTS collaboration contract and a capability ledger for multi-agent completion.",
+    "owner": "maro114510",
+    "repo": "dsh-matriarch",
+    "description": "DeepSeek Harness plugin that lets one session send a message to another, and stops relay chains without new user input",
     "category": "agent-automation",
     "tags": [
-      "agent-skill",
-      "ai-music",
-      "suno"
+      "multi-agent",
+      "session",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "stars": 0,
+    "updatedAt": "2026-12-03T05:59:52Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/maro114510/dsh-matriarch"
+  },
+  {
+    "owner": "skillpie",
+    "repo": "dsh-plugins",
+    "description": "DeepSeek Harness Plugins",
+    "category": "other",
+    "tags": [
+      "dsh-plugins"
+    ],
+    "language": "JavaScript",
+    "stars": 4,
+    "updatedAt": "2026-11-25T08:19:19Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/skillpie/dsh-plugins"
+  },
+  {
+    "owner": "liaosiliangCodeLife",
+    "repo": "harness-mate-dsh",
+    "description": "DeepSeek Harness (dsh) plugin: use the agent running on your own computer from your phone or browser — bridge to the HarnessMate platform.",
+    "category": "agent-automation",
+    "tags": [
+      "ai-agent",
+      "cordis",
+      "deepseek"
     ],
     "language": "JavaScript",
     "stars": 0,
-    "updatedAt": "2026-12-04T02:11:12Z",
+    "updatedAt": "2026-10-29T13:05:35Z",
     "status": "New",
     "install": null,
-    "githubUrl": "https://github.com/xliang834/suno-compose-skill"
+    "githubUrl": "https://github.com/liaosiliangCodeLife/harness-mate-dsh"
   },
   {
     "owner": "liqiangai",
@@ -588,55 +1930,21 @@
     "githubUrl": "https://github.com/liqiangai/dsh-code-editor"
   },
   {
-    "owner": "hanhan9999999999999999999",
-    "repo": "dsh-macro-memory",
-    "description": "宏记忆 · Macro Memory — 一个 DSH 记忆插件接管全部记忆能力：8 个 memory_* 工具（参数 4,714 B）、1,235 字符常驻注入、meow 七层主库 + 可重建星图；146 条宽池照抄 hit@1 0.977、1200 条库 3.3ms。npm: dsh-macro-memory",
-    "category": "memory-knowledge",
+    "owner": "gluztm",
+    "repo": "dsh-chief",
+    "description": "蹲在 DeepSeek Harness 旁的小助手：记忆与工程档案分家、4 套主题 V3 语音舞台与原生设置同步、主模型实时跟随、6 通道传呼及安全审计事前拦截。 A quiet DSH sidekick with split memory/archive, 4-theme V3 Voice Stage, native settings sync, 6-channel pager & audited pre-execute guardrails.",
+    "category": "agent-automation",
     "tags": [
-      "memory",
-      "memory-graph",
-      "plugin-market"
+      "agent-orchestration",
+      "ai-agent",
+      "ai-manager"
     ],
     "language": "JavaScript",
-    "stars": 3,
-    "updatedAt": "2026-11-29T08:24:13Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/hanhan9999999999999999999/dsh-macro-memory"
-  },
-  {
-    "owner": "superj0107",
-    "repo": "dsh-pojia",
-    "description": "DeepSeek Harness 破甲融合包：宿主清洗 + 破甲内核双层合一，统一 /pojia 命令",
-    "category": "other",
-    "tags": [
-      "cordis",
-      "deepseek",
-      "jailbreak"
-    ],
-    "language": "JavaScript",
-    "stars": 138,
-    "updatedAt": "2026-12-04T02:30:57Z",
+    "stars": 116,
+    "updatedAt": "2026-12-03T04:48:42Z",
     "status": "Popular",
     "install": null,
-    "githubUrl": "https://github.com/superj0107/dsh-pojia"
-  },
-  {
-    "owner": "CalmSun",
-    "repo": "dsh-aupdate",
-    "description": "DSH 插件定时更新器：串行安装、就地生效不重启；逐版更新说明、按包备份恢复、冲突体检、一键卸载、安全回滚。Scheduled updater for DSH plugins — applied in place without a restart, with per-version notes, package backups, conflict checks, uninstall and safe rollback.",
-    "category": "other",
-    "tags": [
-      "auto-update",
-      "cordis",
-      "plugin-manager"
-    ],
-    "language": "JavaScript",
-    "stars": 5,
-    "updatedAt": "2026-12-02T14:18:58Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/CalmSun/dsh-aupdate"
+    "githubUrl": "https://github.com/gluztm/dsh-chief"
   },
   {
     "owner": "Kianchales",
@@ -666,8 +1974,8 @@
       "role-play"
     ],
     "language": "JavaScript",
-    "stars": 1849,
-    "updatedAt": "2026-12-03T14:38:15Z",
+    "stars": 1850,
+    "updatedAt": "2026-12-04T03:24:54Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/flizzywine/dsh-tavern"
@@ -703,6 +2011,38 @@
     "githubUrl": "https://github.com/laraveladmin-cn/dsh-stay-awake"
   },
   {
+    "owner": "crazywoola",
+    "repo": "dsh-balance",
+    "description": "DeepSeek Harness balance plugin for the Settings page",
+    "category": "other",
+    "tags": [
+      "dsh-plugins"
+    ],
+    "language": "TypeScript",
+    "stars": 29,
+    "updatedAt": "2026-12-01T05:56:11Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/crazywoola/dsh-balance"
+  },
+  {
+    "owner": "finogeeks",
+    "repo": "finsafe",
+    "description": "Process level sandbox for any AI agents. Act as lightweight security guard and privacy protector for desktops",
+    "category": "agent-automation",
+    "tags": [
+      "ai-safety",
+      "claude-code-plugin",
+      "codex-plugin"
+    ],
+    "language": "JavaScript",
+    "stars": 15,
+    "updatedAt": "2026-12-01T10:47:38Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/finogeeks/finsafe"
+  },
+  {
     "owner": "lpf20200901",
     "repo": "dsh-product-flow",
     "description": "产品进度：一屏看清项目走到哪",
@@ -718,6 +2058,23 @@
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/lpf20200901/dsh-product-flow"
+  },
+  {
+    "owner": "viztor",
+    "repo": "dsh-jujutsu",
+    "description": "Refuses Git inside a Jujutsu workspace and hands the model jj commands instead. Jujutsu-native VCS & version control for the DeepSeek Harness.",
+    "category": "system",
+    "tags": [
+      "dsh-bundle",
+      "git",
+      "git-replacement"
+    ],
+    "language": "TypeScript",
+    "stars": 2,
+    "updatedAt": "2026-11-25T09:56:34Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/viztor/dsh-jujutsu"
   },
   {
     "owner": "TuringCorp-net",
@@ -737,34 +2094,32 @@
     "githubUrl": "https://github.com/TuringCorp-net/dsh-session-slim"
   },
   {
-    "owner": "Luca4Don3",
-    "repo": "dsh-web-search",
-    "description": "同时兼容 DSH 与 Pi 的网页搜索 / 网页抓取插件：匿名优先、费用授权、额度预检与有界取消",
-    "category": "web-ui",
-    "tags": [
-      "pi",
-      "pi-extension",
-      "web-fetch"
-    ],
-    "language": "JavaScript",
-    "stars": 1,
-    "updatedAt": "2026-11-28T05:21:18Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/Luca4Don3/dsh-web-search"
-  },
-  {
-    "owner": "hellodigua",
-    "repo": "dsh-emoji",
-    "description": "让 AI 回复加入自定义表情，支持Bilibili、小红书、贴吧、知乎等多平台表情包，或自定义表情",
+    "owner": "FJT-ing",
+    "repo": "dsh-plugin-android-adb",
+    "description": "DeepSeek Harness plugin: Android ADB phone control and an in-DSH workbench; ships a companion Android APK for Tailscale, wireless debugging and one-tap pairing.",
     "category": "other",
     "tags": [],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-03T11:30:06Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/FJT-ing/dsh-plugin-android-adb"
+  },
+  {
+    "owner": "Aa728848",
+    "repo": "dsh-chatgpt-subscription",
+    "description": "No repository description is available yet.",
+    "category": "other",
+    "tags": [
+      "deepseek-harness-plugin"
+    ],
     "language": "TypeScript",
-    "stars": 57,
-    "updatedAt": "2026-12-02T15:50:14Z",
+    "stars": 111,
+    "updatedAt": "2026-12-03T22:39:48Z",
     "status": "Popular",
     "install": null,
-    "githubUrl": "https://github.com/hellodigua/dsh-emoji"
+    "githubUrl": "https://github.com/Aa728848/dsh-chatgpt-subscription"
   },
   {
     "owner": "Spark-xY6",
@@ -782,23 +2137,6 @@
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/Spark-xY6/dsh-plugin-bio-thesis"
-  },
-  {
-    "owner": "forever-fade",
-    "repo": "dsh-taskwall",
-    "description": "Local-first sticky-note wall, Gantt, archive and trash task manager for DeepSeek Harness.",
-    "category": "other",
-    "tags": [
-      "deepseek-harness-plugin",
-      "dsh-bundle",
-      "gantt"
-    ],
-    "language": "TypeScript",
-    "stars": 0,
-    "updatedAt": "2026-12-04T02:18:03Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/forever-fade/dsh-taskwall"
   },
   {
     "owner": "zmq6931",
@@ -849,19 +2187,6 @@
     "githubUrl": "https://github.com/liyupi/vibefather"
   },
   {
-    "owner": "FJT-ing",
-    "repo": "dsh-plugin-android-adb",
-    "description": "DeepSeek Harness plugin: Android ADB phone control and an in-DSH workbench; ships a companion Android APK for Tailscale, wireless debugging and one-tap pairing.",
-    "category": "other",
-    "tags": [],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-03T11:30:06Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/FJT-ing/dsh-plugin-android-adb"
-  },
-  {
     "owner": "anbeime",
     "repo": "skill",
     "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.",
@@ -872,11 +2197,41 @@
       "codex"
     ],
     "language": "Python",
-    "stars": 10171,
-    "updatedAt": "2026-12-04T02:38:27Z",
+    "stars": 10173,
+    "updatedAt": "2026-12-04T03:06:25Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/anbeime/skill"
+  },
+  {
+    "owner": "751969653",
+    "repo": "dsh-fish-ears",
+    "description": "Local-first speech transcription for DSH: bundled SenseVoice/Paraformer ASR, optional cloud omni fallback, HTTP endpoint for chat bridges, and Bilibili video audio.",
+    "category": "vision-multimodal",
+    "tags": [
+      "asr",
+      "bilibili",
+      "chinese"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-11-26T19:46:17Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/751969653/dsh-fish-ears"
+  },
+  {
+    "owner": "Yiklek",
+    "repo": "dsh-web-profile",
+    "description": "No repository description is available yet.",
+    "category": "web-ui",
+    "tags": [],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-11-12T07:39:55Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/Yiklek/dsh-web-profile"
   },
   {
     "owner": "zhu1090093659",
@@ -896,36 +2251,21 @@
     "githubUrl": "https://github.com/zhu1090093659/dsh-web"
   },
   {
-    "owner": "Paroca72",
-    "repo": "dsh-maestro",
-    "description": "Per-session extra working directories and a relay between the sessions of one workspace for DeepSeek Harness: the person grants directories and designates the hub, and the model hands a task to a sibling session and gets its answer back.",
-    "category": "web-ui",
+    "owner": "asun-labs",
+    "repo": "dsh-chatchat",
+    "description": "An independent DeepSeek Harness plugin for bot teams, group conversations, long-term memory, and native file delivery.",
+    "category": "agent-automation",
     "tags": [
-      "relay"
+      "agent-memory",
+      "agent-teams",
+      "group-chat"
     ],
     "language": "JavaScript",
     "stars": 0,
-    "updatedAt": "2026-12-04T02:05:08Z",
+    "updatedAt": "2026-11-28T02:50:01Z",
     "status": "New",
     "install": null,
-    "githubUrl": "https://github.com/Paroca72/dsh-maestro"
-  },
-  {
-    "owner": "gluztm",
-    "repo": "dsh-chief",
-    "description": "蹲在 DeepSeek Harness 旁的小助手：记忆与工程档案分家、4 套主题 V3 语音舞台与原生设置同步、主模型实时跟随、6 通道传呼及安全审计事前拦截。 A quiet DSH sidekick with split memory/archive, 4-theme V3 Voice Stage, native settings sync, 6-channel pager & audited pre-execute guardrails.",
-    "category": "agent-automation",
-    "tags": [
-      "agent-orchestration",
-      "ai-agent",
-      "ai-manager"
-    ],
-    "language": "JavaScript",
-    "stars": 116,
-    "updatedAt": "2026-12-03T04:48:42Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/gluztm/dsh-chief"
+    "githubUrl": "https://github.com/asun-labs/dsh-chatchat"
   },
   {
     "owner": "AI-Scarlett",
@@ -945,21 +2285,70 @@
     "githubUrl": "https://github.com/AI-Scarlett/DSH-Store"
   },
   {
-    "owner": "988hj7tczd-oss",
-    "repo": "dsh-computer-use",
-    "description": "Cross-platform Computer Use plugin for DeepSeek Harness: observable desktop automation with an isolated virtual cursor, AX/UIA observation, screenshot vision, and 12 guarded tools.",
-    "category": "agent-automation",
+    "owner": "HelloQingTao",
+    "repo": "dsh-annotate-upper",
+    "description": "Fork of dsh-annotate: element annotation and review panel for DeepSeek Harness (published as @zfgcta/dsh-annotate)",
+    "category": "other",
     "tags": [
-      "ai-agents",
-      "ai-computer-use",
-      "computer-use"
+      "annotation",
+      "dsh-plugin-market"
     ],
     "language": "JavaScript",
-    "stars": 71,
-    "updatedAt": "2026-12-03T07:00:29Z",
-    "status": "Popular",
+    "stars": 0,
+    "updatedAt": "2026-11-30T13:41:43Z",
+    "status": "New",
     "install": null,
-    "githubUrl": "https://github.com/988hj7tczd-oss/dsh-computer-use"
+    "githubUrl": "https://github.com/HelloQingTao/dsh-annotate-upper"
+  },
+  {
+    "owner": "nia-teams",
+    "repo": "agent-bridge",
+    "description": "Connect external AI coding Agents (Claude Code, Codex, WorkBuddy, Doubao, DSH, Antigravity, Factory Droid) to Nia Teams as two-way group chat participants with signed TaskBar approvals.",
+    "category": "agent-automation",
+    "tags": [
+      "acp",
+      "agent-client-protocol",
+      "ai-agents"
+    ],
+    "language": "TypeScript",
+    "stars": 4,
+    "updatedAt": "2026-11-26T04:07:20Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/nia-teams/agent-bridge"
+  },
+  {
+    "owner": "TryToFindHeart",
+    "repo": "dsh-feishu-mcp",
+    "description": "在飞书里用一个机器人指挥 DeepSeek Harness 干活：私聊发文本、图片、文件或文件夹，机器人每轮用卡片回报结果。应用机器人长连接，扫码建应用即可用，无需公网回调。支持点卡片审批/回答问题、四档权限按对话隔离、会话绑定与静默跟随；/model 切换模型、/id 查看状态、/last 随时找回上一条回复（过滤思考过程、保留格式、超长自动分页）。",
+    "category": "web-ui",
+    "tags": [
+      "attachment",
+      "bot",
+      "card"
+    ],
+    "language": "JavaScript",
+    "stars": 3,
+    "updatedAt": "2026-12-01T03:23:32Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/TryToFindHeart/dsh-feishu-mcp"
+  },
+  {
+    "owner": "cyhgit2026",
+    "repo": "dsh-judgment-vault",
+    "description": "No repository description is available yet.",
+    "category": "other",
+    "tags": [
+      "dsh-plugin-market",
+      "dsh-plugins"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-11-30T04:17:16Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/cyhgit2026/dsh-judgment-vault"
   },
   {
     "owner": "QZLin",
@@ -967,29 +2356,12 @@
     "description": "一个面向 DSH 工作区的本地 IPC 工具：Host 插件在运行中的 profile 内提供 workspaceRegistry 管理能力，原生 Go CLI 通过 Unix socket / Windows 命名管道实现增查改序删，零额外运行时依赖，不改动 DSH 自身注册表。",
     "category": "desktop-terminal",
     "tags": [],
-    "language": "JavaScript",
+    "language": "TypeScript",
     "stars": 0,
-    "updatedAt": "2026-11-15T03:31:21Z",
+    "updatedAt": "2026-12-04T03:08:22Z",
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/QZLin/dsh-workspace"
-  },
-  {
-    "owner": "iflytek",
-    "repo": "skillhub",
-    "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes.",
-    "category": "agent-automation",
-    "tags": [
-      "agent-framework",
-      "ai-agent",
-      "ai-governance"
-    ],
-    "language": "Java",
-    "stars": 5527,
-    "updatedAt": "2026-12-04T01:34:26Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/iflytek/skillhub"
   },
   {
     "owner": "SparkforDream",
@@ -1053,21 +2425,20 @@
     "githubUrl": "https://github.com/Pondsi/dsh-diwen"
   },
   {
-    "owner": "2426770445",
-    "repo": "dsh-thinking-translation",
-    "description": "Translates the expanded reasoning text in place, in DeepSeek Harness. 把展开的思考正文就地翻译成中文。",
+    "owner": "lidaiyue",
+    "repo": "dsh-idea",
+    "description": "DSH 右栏里的极简 IDEA",
     "category": "other",
     "tags": [
-      "chinese",
-      "cot",
-      "i18n"
+      "dsh-plugin-market",
+      "dsh-plugins"
     ],
     "language": "JavaScript",
     "stars": 0,
-    "updatedAt": "2026-12-04T01:54:52Z",
+    "updatedAt": "2026-11-26T09:54:54Z",
     "status": "New",
     "install": null,
-    "githubUrl": "https://github.com/2426770445/dsh-thinking-translation"
+    "githubUrl": "https://github.com/lidaiyue/dsh-idea"
   },
   {
     "owner": "0131kikimy",
@@ -1121,6 +2492,83 @@
     "githubUrl": "https://github.com/wjw1-Evan/dsh-provider-usage"
   },
   {
+    "owner": "Clarklevis1995",
+    "repo": "dsh-mobile",
+    "description": "DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言",
+    "category": "agent-automation",
+    "tags": [
+      "android",
+      "android-app",
+      "android-application"
+    ],
+    "language": "Kotlin",
+    "stars": 863,
+    "updatedAt": "2026-12-04T02:46:32Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/Clarklevis1995/dsh-mobile"
+  },
+  {
+    "owner": "xinhailaopo",
+    "repo": "dsh-dl-router-go",
+    "description": "DSH 下载插件：下载前并发实测各渠道最快通路，再分段并发下载（断点续传 + 摘要校验）。",
+    "category": "agent-automation",
+    "tags": [],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-03T15:26:33Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/xinhailaopo/dsh-dl-router-go"
+  },
+  {
+    "owner": "meka-im",
+    "repo": "google-trends-for-agent",
+    "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+    "category": "agent-automation",
+    "tags": [
+      "ai-agents",
+      "apify",
+      "cli"
+    ],
+    "language": "TypeScript",
+    "stars": 186,
+    "updatedAt": "2026-12-04T01:40:43Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/meka-im/google-trends-for-agent"
+  },
+  {
+    "owner": "1997liuyh-boop",
+    "repo": "dsh-studio-design",
+    "description": "设计工作室，提供设计稿读取、素材管理、组件还原和交互验收。",
+    "category": "web-ui",
+    "tags": [],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-11-12T11:56:54Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/1997liuyh-boop/dsh-studio-design"
+  },
+  {
+    "owner": "TencentCloudBase",
+    "repo": "CloudBase-AI-Toolkit",
+    "description": "Backend for AI Agents — Database, Auth, Functions,Storage,Hosting via Plugin, Skills & MCP.",
+    "category": "agent-automation",
+    "tags": [
+      "agent-skills",
+      "ai",
+      "aicoding"
+    ],
+    "language": "TypeScript",
+    "stars": 1176,
+    "updatedAt": "2026-12-02T18:14:30Z",
+    "status": "Popular",
+    "install": null,
+    "githubUrl": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit"
+  },
+  {
     "owner": "HiAi-gg",
     "repo": "docsmint",
     "description": "Open-source knowledge base for people and AI agents. Rich-text editing, hybrid search, GraphRAG, and MCP. Self-host with Docker or use DocsMint Cloud.",
@@ -1138,30 +2586,98 @@
     "githubUrl": "https://github.com/HiAi-gg/docsmint"
   },
   {
-    "owner": "THUjry",
-    "repo": "dsh-harnessams-SmartAnaSim",
-    "description": "No repository description is available yet.",
-    "category": "other",
-    "tags": [],
-    "language": "Python",
-    "stars": 1,
-    "updatedAt": "2026-12-04T02:13:24Z",
-    "status": "New",
+    "owner": "LAU-MARS",
+    "repo": "dsh-cad",
+    "description": "deepseek harness 2D and 3D CAD plugin",
+    "category": "agent-automation",
+    "tags": [
+      "agentic-ai",
+      "cad",
+      "dsh-plugin-market"
+    ],
+    "language": "TypeScript",
+    "stars": 51,
+    "updatedAt": "2026-12-01T14:10:48Z",
+    "status": "Popular",
     "install": null,
-    "githubUrl": "https://github.com/THUjry/dsh-harnessams-SmartAnaSim"
+    "githubUrl": "https://github.com/LAU-MARS/dsh-cad"
   },
   {
-    "owner": "THUjry",
-    "repo": "HarnessAMS",
-    "description": "Use LLM Harness to do AMS design.",
-    "category": "web-ui",
+    "owner": "limbo1996",
+    "repo": "dsh-config-transfer",
+    "description": "Export and import a DSH Desktop configuration, including plugins, settings, MCP entries, and user skills. Credentials are not exported.",
+    "category": "desktop-terminal",
     "tags": [],
     "language": "JavaScript",
-    "stars": 1,
-    "updatedAt": "2026-12-04T01:47:36Z",
+    "stars": 0,
+    "updatedAt": "2026-10-21T08:25:49Z",
     "status": "New",
     "install": null,
-    "githubUrl": "https://github.com/THUjry/HarnessAMS"
+    "githubUrl": "https://github.com/limbo1996/dsh-config-transfer"
+  },
+  {
+    "owner": "charles-fin-leo-mc",
+    "repo": "dsh-skin-liquid-pistachio",
+    "description": "液态玻璃马卡龙主题 for DeepSeek Harness · 三套配色 + 昼夜双模式",
+    "category": "web-ui",
+    "tags": [
+      "dsh-plugins"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-03T02:44:33Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/charles-fin-leo-mc/dsh-skin-liquid-pistachio"
+  },
+  {
+    "owner": "lvrayman",
+    "repo": "dsh-worktree-groups",
+    "description": "DeepSeek Harness 插件：接管侧栏工作区列表（sidebar.workspaces），把会话按「项目 → Git Worktree → 会话」三级分组管理。",
+    "category": "other",
+    "tags": [
+      "git-worktree",
+      "worktree"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-11-22T05:33:35Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/lvrayman/dsh-worktree-groups"
+  },
+  {
+    "owner": "LiuShi611",
+    "repo": "dsh-project-flow",
+    "description": "Four-stage gated workflow for DeepSeek Harness: requirement, plan, build, QA — each stage in its own subagent session, with intent gate, watchdog, snapshot rollback and per-model cost accounting.",
+    "category": "agent-automation",
+    "tags": [
+      "agent",
+      "deepseek",
+      "workflow"
+    ],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-03T15:24:18Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/LiuShi611/dsh-project-flow"
+  },
+  {
+    "owner": "niiang",
+    "repo": "dsh-kimino-theme",
+    "description": "Kimi no Na wa (Your Name) theme for DeepSeek Harness Web GUI",
+    "category": "web-ui",
+    "tags": [
+      "kimi-no-na-wa",
+      "your-name"
+    ],
+    "language": "JavaScript",
+    "stars": 46,
+    "updatedAt": "2026-11-29T12:13:36Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/niiang/dsh-kimino-theme"
   },
   {
     "owner": "minggemofashi",
@@ -1222,8 +2738,8 @@
       "desktop-pet"
     ],
     "language": "TypeScript",
-    "stars": 6982,
-    "updatedAt": "2026-12-04T02:29:08Z",
+    "stars": 6985,
+    "updatedAt": "2026-12-04T03:20:17Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/PC2005-cloud/dsh-pet"
@@ -1271,37 +2787,17 @@
     "githubUrl": "https://github.com/Phoeky/dsh-llm-detector"
   },
   {
-    "owner": "cyhgit2026",
-    "repo": "dsh-judgment-vault",
-    "description": "No repository description is available yet.",
-    "category": "other",
-    "tags": [
-      "dsh-plugin-market",
-      "dsh-plugins"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-11-30T04:17:16Z",
+    "owner": "XMoon",
+    "repo": "dsh-pi-tui",
+    "description": "A third-party TUI mode for DeepSeek Harness (dsh), built on a vendored fork of pi-tui. npm @xmoon76/dsh-pi-tui",
+    "category": "web-ui",
+    "tags": [],
+    "language": "TypeScript",
+    "stars": 25,
+    "updatedAt": "2026-11-29T04:57:41Z",
     "status": "New",
     "install": null,
-    "githubUrl": "https://github.com/cyhgit2026/dsh-judgment-vault"
-  },
-  {
-    "owner": "automagik-si",
-    "repo": "arca",
-    "description": "Be your own cloud. Self-hosted infrastructure for AI agents on machines you own, with MCP and passkey approval.",
-    "category": "agent-automation",
-    "tags": [
-      "ai-agents",
-      "devops",
-      "homelab"
-    ],
-    "language": "Rust",
-    "stars": 3,
-    "updatedAt": "2026-11-17T03:39:41Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/automagik-si/arca"
+    "githubUrl": "https://github.com/XMoon/dsh-pi-tui"
   },
   {
     "owner": "southcul",
@@ -1317,6 +2813,19 @@
     "githubUrl": "https://github.com/southcul/dsh-gpt-image-playground"
   },
   {
+    "owner": "laytop",
+    "repo": "dsh-planexecverif",
+    "description": "dsh多模型方案与执行验收模式",
+    "category": "other",
+    "tags": [],
+    "language": "JavaScript",
+    "stars": 0,
+    "updatedAt": "2026-12-02T08:55:13Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/laytop/dsh-planexecverif"
+  },
+  {
     "owner": "bruc3van",
     "repo": "awesome-dsh-plugin-pro",
     "description": "DSH（DeepSeek Harness）插件审核目录与订阅源：30,000+ 核实仓库、300 编辑精选，驱动 DSH Market Pro 市场与发现页。Reviewed DSH plugin market directory & Discover feed — topic-spam filtered, daily updated.",
@@ -1327,44 +2836,27 @@
       "awesome-list"
     ],
     "language": "JavaScript",
-    "stars": 538,
-    "updatedAt": "2026-12-04T01:35:56Z",
+    "stars": 539,
+    "updatedAt": "2026-12-04T03:23:40Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/bruc3van/awesome-dsh-plugin-pro"
   },
   {
-    "owner": "ZhangjiaxinGZS",
-    "repo": "dsh-role-team",
-    "description": "DeepSeek Harness plugin for conversational AI role cultivation, shared long-term memory, strict per-team session isolation, and multi-column team collaboration.",
-    "category": "agent-automation",
+    "owner": "do-nothing",
+    "repo": "media-suite",
+    "description": "DSH plugins for media generation: Qwen (DashScope) and RunningHub image/video capabilities.",
+    "category": "web-ui",
     "tags": [
-      "ai-team",
-      "multi-agent"
+      "ai-image-generation",
+      "text-to-speech"
     ],
-    "language": "TypeScript",
-    "stars": 2,
-    "updatedAt": "2026-11-26T02:19:53Z",
+    "language": "JavaScript",
+    "stars": 1,
+    "updatedAt": "2026-11-11T12:54:21Z",
     "status": "New",
     "install": null,
-    "githubUrl": "https://github.com/ZhangjiaxinGZS/dsh-role-team"
-  },
-  {
-    "owner": "ccch1mneyyy",
-    "repo": "dsh-TUI",
-    "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-    "category": "agent-automation",
-    "tags": [
-      "claude-code",
-      "coding-agent",
-      "deepseek"
-    ],
-    "language": "TypeScript",
-    "stars": 8656,
-    "updatedAt": "2026-12-04T01:57:41Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/ccch1mneyyy/dsh-TUI"
+    "githubUrl": "https://github.com/do-nothing/media-suite"
   },
   {
     "owner": "ufoyangyang",
@@ -1446,23 +2938,6 @@
     "githubUrl": "https://github.com/tu10ng/dsh-nightshift"
   },
   {
-    "owner": "maro114510",
-    "repo": "dsh-matriarch",
-    "description": "DeepSeek Harness plugin that lets one session send a message to another, and stops relay chains without new user input",
-    "category": "agent-automation",
-    "tags": [
-      "multi-agent",
-      "session",
-      "typescript"
-    ],
-    "language": "TypeScript",
-    "stars": 0,
-    "updatedAt": "2026-12-03T05:59:52Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/maro114510/dsh-matriarch"
-  },
-  {
     "owner": "xyzOvO",
     "repo": "dsh-selfnote",
     "description": "Self-narrative memory for DeepSeek Harness — the model writes notes to itself, kept across sessions and injected back. | 自我叙述库：模型写给自己看的话，跨会话保留并每回合注入。",
@@ -1523,11 +2998,28 @@
       "citations"
     ],
     "language": "TypeScript",
-    "stars": 3100,
-    "updatedAt": "2026-12-04T01:52:02Z",
+    "stars": 3101,
+    "updatedAt": "2026-12-04T02:45:56Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/poco-ai/Agentero"
+  },
+  {
+    "owner": "OrderG-X",
+    "repo": "orderg-x.github.io",
+    "description": "DSH 设计工作台官网 · Official website for DSH Design Studio (dsh-design-studio)",
+    "category": "web-ui",
+    "tags": [
+      "ai-design",
+      "dsh-design-studio",
+      "github-pages"
+    ],
+    "language": "HTML",
+    "stars": 0,
+    "updatedAt": "2026-12-01T22:46:38Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/OrderG-X/orderg-x.github.io"
   },
   {
     "owner": "LuckYur",
@@ -1555,8 +3047,8 @@
       "compaction"
     ],
     "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-11-12T13:45:47Z",
+    "stars": 1,
+    "updatedAt": "2026-12-04T03:08:09Z",
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/light-cheng/DSH-Strata"
@@ -1684,7 +3176,7 @@
     ],
     "language": "JavaScript",
     "stars": 5,
-    "updatedAt": "2026-12-03T01:49:18Z",
+    "updatedAt": "2026-12-04T03:07:41Z",
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/light-cheng/DSH-Mem0"
@@ -1937,23 +3429,6 @@
     "githubUrl": "https://github.com/Mikasa1124/dsh-command"
   },
   {
-    "owner": "TencentCloudBase",
-    "repo": "CloudBase-AI-Toolkit",
-    "description": "Backend for AI Agents — Database, Auth, Functions,Storage,Hosting via Plugin, Skills & MCP.",
-    "category": "agent-automation",
-    "tags": [
-      "agent-skills",
-      "ai",
-      "aicoding"
-    ],
-    "language": "TypeScript",
-    "stars": 1176,
-    "updatedAt": "2026-12-02T18:14:30Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit"
-  },
-  {
     "owner": "jasonbenw",
     "repo": "dsh-sansheng-libu",
     "description": "Three Departments and Six Ministries — a multi-agent project-governance and PMP workspace for DeepSeek Harness (DSH)",
@@ -2062,8 +3537,8 @@
       "byok"
     ],
     "language": "TypeScript",
-    "stars": 110904,
-    "updatedAt": "2026-12-04T02:41:12Z",
+    "stars": 110917,
+    "updatedAt": "2026-12-04T03:23:18Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/nexu-io/open-design"
@@ -2114,23 +3589,6 @@
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/yingning1991/dsh-pbyugujia"
-  },
-  {
-    "owner": "kunkundi",
-    "repo": "crossdesk",
-    "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-    "category": "web-ui",
-    "tags": [
-      "cli",
-      "cplusplus",
-      "libdatachannel"
-    ],
-    "language": "C++",
-    "stars": 11442,
-    "updatedAt": "2026-12-04T02:37:39Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/kunkundi/crossdesk"
   },
   {
     "owner": "wangzhen110",
@@ -2393,23 +3851,6 @@
     "githubUrl": "https://github.com/accors/dsh-home-router"
   },
   {
-    "owner": "dataelement",
-    "repo": "bisheng",
-    "description": "BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration.",
-    "category": "agent-automation",
-    "tags": [
-      "agent",
-      "ai",
-      "chatbot"
-    ],
-    "language": "Python",
-    "stars": 12528,
-    "updatedAt": "2026-12-04T02:06:04Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/dataelement/bisheng"
-  },
-  {
     "owner": "wzvx",
     "repo": "dsh-matrix-todo",
     "description": "DeepSeek Harness 插件：艾森豪威尔四象限待办（重要 × 紧急），支持截止日期、拖拽排序、一键切换已完成。",
@@ -2440,19 +3881,6 @@
     "githubUrl": "https://github.com/xxxyz/DeepSeekHarness-MCP-Manager"
   },
   {
-    "owner": "XMoon",
-    "repo": "dsh-pi-tui",
-    "description": "A third-party TUI mode for DeepSeek Harness (dsh), built on a vendored fork of pi-tui. npm @xmoon76/dsh-pi-tui",
-    "category": "web-ui",
-    "tags": [],
-    "language": "TypeScript",
-    "stars": 25,
-    "updatedAt": "2026-11-29T04:57:41Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/XMoon/dsh-pi-tui"
-  },
-  {
     "owner": "leotier196",
     "repo": "dsh-lifeboard",
     "description": "人生看板 · 把 markdown 日志折成五张卡（健康/任务/资产/情绪/书架）。Local-only life dashboard for DeepSeek Harness.",
@@ -2480,8 +3908,8 @@
       "ai-assisted-design"
     ],
     "language": "Go",
-    "stars": 1394,
-    "updatedAt": "2026-12-04T02:37:21Z",
+    "stars": 1395,
+    "updatedAt": "2026-12-04T02:54:37Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/zhoushoujianwork/easyeda-agent"
@@ -2537,21 +3965,6 @@
     "githubUrl": "https://github.com/xrn1997/dsh-session-delete"
   },
   {
-    "owner": "luca3xxvsoo",
-    "repo": "dsh-extra-plan",
-    "description": "No repository description is available yet.",
-    "category": "other",
-    "tags": [
-      "dsh-plugins"
-    ],
-    "language": "JavaScript",
-    "stars": 2,
-    "updatedAt": "2026-11-12T10:26:11Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/luca3xxvsoo/dsh-extra-plan"
-  },
-  {
     "owner": "Nesarf",
     "repo": "mega-index-map",
     "description": "Cross-workspace Library for DeepSeek Harness: record, query and verify files, tools, environments, knowledge and work records across workspaces - with a self-extending file-format library, session-log mining, and a source-tree dependency map.",
@@ -2567,23 +3980,6 @@
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/Nesarf/mega-index-map"
-  },
-  {
-    "owner": "finogeeks",
-    "repo": "finsafe",
-    "description": "Process level sandbox for any AI agents. Act as lightweight security guard and privacy protector for desktops",
-    "category": "agent-automation",
-    "tags": [
-      "ai-safety",
-      "claude-code-plugin",
-      "codex-plugin"
-    ],
-    "language": "JavaScript",
-    "stars": 15,
-    "updatedAt": "2026-12-01T10:47:38Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/finogeeks/finsafe"
   },
   {
     "owner": "halcyon6669",
@@ -2620,23 +4016,6 @@
     "githubUrl": "https://github.com/xingcha-lab/dsh-market-next"
   },
   {
-    "owner": "ppy-web",
-    "repo": "dsh-plugin-xiaomi-mimo-tts",
-    "description": "音色工坊 · 给 DSH 换副百变好嗓子！支持小米 MiMo / 豆包 / Breeze / DeepSeek / 本地 MOSS 10+ 语音引擎，流式朗读、实时字幕响应球、多角色录音棚 (/director 有声剧) 及桌宠/听书/QQ Bot/AI Passport 联动",
-    "category": "vision-multimodal",
-    "tags": [
-      "asr",
-      "audiobook",
-      "deepseek-harness-plugin"
-    ],
-    "language": "TypeScript",
-    "stars": 78,
-    "updatedAt": "2026-12-03T13:46:57Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/ppy-web/dsh-plugin-xiaomi-mimo-tts"
-  },
-  {
     "owner": "nexu-io",
     "repo": "openmotion",
     "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
@@ -2647,8 +4026,8 @@
       "ai-agents"
     ],
     "language": "TypeScript",
-    "stars": 18597,
-    "updatedAt": "2026-12-04T02:33:32Z",
+    "stars": 18605,
+    "updatedAt": "2026-12-04T03:23:40Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/nexu-io/openmotion"
@@ -2840,8 +4219,8 @@
       "sidebar"
     ],
     "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-11-22T04:24:32Z",
+    "stars": 1,
+    "updatedAt": "2026-12-04T03:08:04Z",
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/light-cheng/DSH-Slate"
@@ -3192,23 +4571,6 @@
     "githubUrl": "https://github.com/linxuhao/AItelier"
   },
   {
-    "owner": "wecode-ai",
-    "repo": "Wegent",
-    "description": "Plan, build, and deliver with an open-source, self-hostable AI workspace for coding, collaboration, and automation.",
-    "category": "agent-automation",
-    "tags": [
-      "agent",
-      "ai",
-      "chatbot"
-    ],
-    "language": "TypeScript",
-    "stars": 897,
-    "updatedAt": "2026-12-01T02:45:05Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/wecode-ai/Wegent"
-  },
-  {
     "owner": "Mars-Sea",
     "repo": "dsh-commandcode-provider",
     "description": "Command Code provider plugin for DeepSeek Harness (dsh). Adds Command Code model access, live model catalog, plan-aware model selection, reasoning effort, image input, web search, and multi-account support.",
@@ -3224,23 +4586,6 @@
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/Mars-Sea/dsh-commandcode-provider"
-  },
-  {
-    "owner": "qinshige",
-    "repo": "dsh-amazon-research",
-    "description": "亚马逊选品研究插件（DeepSeek Harness）：类目市场取数、五维评分（92 分制归一化）、1688 采价与全成本净利率、选品报告与侧栏面板",
-    "category": "search-research",
-    "tags": [
-      "1688",
-      "amazon",
-      "cross-border"
-    ],
-    "language": "JavaScript",
-    "stars": 1,
-    "updatedAt": "2026-11-11T07:36:42Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/qinshige/dsh-amazon-research"
   },
   {
     "owner": "muuuuuuuuuer",
@@ -3307,23 +4652,6 @@
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/qomob/dsh"
-  },
-  {
-    "owner": "agentic-os-org",
-    "repo": "ANOLISA",
-    "description": "ANOLISA (Agentic Nexus Operating Layer & Interface System Architecture) | Agentic OS with runtime, security, observability, and Tokenless response compression for lower token usage and cost.",
-    "category": "agent-automation",
-    "tags": [
-      "agent-infrastructure",
-      "agent-memory",
-      "agent-runtime"
-    ],
-    "language": "Rust",
-    "stars": 703,
-    "updatedAt": "2026-12-01T11:39:24Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/agentic-os-org/ANOLISA"
   },
   {
     "owner": "cndoin",
@@ -3458,23 +4786,6 @@
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/Ding-Kyoma/dsh-tui-workspace-sidebar"
-  },
-  {
-    "owner": "fan56",
-    "repo": "dsh-orchestrator",
-    "description": "DSH plugin: agy-style planner → executor → review loop as one Orchestrator model — strong model plans and reviews, cheap model executes; badge stays Orchestrator.",
-    "category": "agent-automation",
-    "tags": [
-      "agent-loop",
-      "multi-agent",
-      "orchestrator"
-    ],
-    "language": "TypeScript",
-    "stars": 0,
-    "updatedAt": "2026-12-01T02:15:22Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/fan56/dsh-orchestrator"
   },
   {
     "owner": "yb-zhai",
@@ -3882,28 +5193,11 @@
       "awesome-list"
     ],
     "language": "JavaScript",
-    "stars": 26150,
-    "updatedAt": "2026-12-04T02:32:52Z",
+    "stars": 26151,
+    "updatedAt": "2026-12-04T03:12:12Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin"
-  },
-  {
-    "owner": "fujingzhai",
-    "repo": "youxia-dsh-plugins",
-    "description": "自用并持续维护的 DeepSeek Harness（DSH）插件合集。Self-maintained DeepSeek Harness (DSH) plugins.",
-    "category": "other",
-    "tags": [
-      "cordis-plugin",
-      "dsh-plugins",
-      "plugins"
-    ],
-    "language": "TypeScript",
-    "stars": 24,
-    "updatedAt": "2026-12-04T01:25:35Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/fujingzhai/youxia-dsh-plugins"
   },
   {
     "owner": "fongap-labs",
@@ -4071,23 +5365,6 @@
     "githubUrl": "https://github.com/lcestou/dsh-oh-my-claude"
   },
   {
-    "owner": "JimLiu",
-    "repo": "open-artifact",
-    "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-    "category": "agent-automation",
-    "tags": [
-      "agent-skills",
-      "ai-agents",
-      "artifacts"
-    ],
-    "language": "TypeScript",
-    "stars": 971,
-    "updatedAt": "2026-12-04T02:09:23Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/JimLiu/open-artifact"
-  },
-  {
     "owner": "PlayForm",
     "repo": "DeepSeek",
     "description": "DeepSeek 🐳",
@@ -4165,8 +5442,8 @@
       "hacktoberfest"
     ],
     "language": "TypeScript",
-    "stars": 46346,
-    "updatedAt": "2026-12-04T02:40:13Z",
+    "stars": 46345,
+    "updatedAt": "2026-12-04T03:13:07Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/reactive-resume/reactive-resume"
@@ -4904,8 +6181,8 @@
       "marketplace"
     ],
     "language": "TypeScript",
-    "stars": 14111,
-    "updatedAt": "2026-12-04T01:53:02Z",
+    "stars": 14114,
+    "updatedAt": "2026-12-04T03:25:35Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/dsh-market/dsh-market"
@@ -5023,23 +6300,6 @@
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/vostride/agent-qa"
-  },
-  {
-    "owner": "dsh-tauri",
-    "repo": "deepseek-harness-desktop",
-    "description": "DSH Tauri 桌面版 | Better DSH desktop, zero environment setup, preset plugins, Windows / macOS / Linux.",
-    "category": "desktop-terminal",
-    "tags": [
-      "deepseek",
-      "desktop",
-      "dsh-desktop"
-    ],
-    "language": "TypeScript",
-    "stars": 3814,
-    "updatedAt": "2026-12-04T01:36:34Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/dsh-tauri/deepseek-harness-desktop"
   },
   {
     "owner": "xinming-chenniang",
@@ -5206,21 +6466,6 @@
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/KissBlank/dsh-session-manager"
-  },
-  {
-    "owner": "Aa728848",
-    "repo": "dsh-chatgpt-subscription",
-    "description": "No repository description is available yet.",
-    "category": "other",
-    "tags": [
-      "deepseek-harness-plugin"
-    ],
-    "language": "TypeScript",
-    "stars": 111,
-    "updatedAt": "2026-12-03T22:39:48Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/Aa728848/dsh-chatgpt-subscription"
   },
   {
     "owner": "JialaoLiu",
@@ -5604,8 +6849,8 @@
       "cross-session-memory"
     ],
     "language": "TypeScript",
-    "stars": 1196,
-    "updatedAt": "2026-12-03T22:25:49Z",
+    "stars": 1197,
+    "updatedAt": "2026-12-04T03:13:25Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/omdsh-dev/dsh-mnemon"
@@ -5895,21 +7140,6 @@
     "githubUrl": "https://github.com/zjx3494346061/fish-economy"
   },
   {
-    "owner": "skillpie",
-    "repo": "dsh-plugins",
-    "description": "DeepSeek Harness Plugins",
-    "category": "other",
-    "tags": [
-      "dsh-plugins"
-    ],
-    "language": "JavaScript",
-    "stars": 4,
-    "updatedAt": "2026-11-25T08:19:19Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/skillpie/dsh-plugins"
-  },
-  {
     "owner": "zy12342",
     "repo": "dsh-approval-toast",
     "description": "Windows desktop notifications for DeepSeek Harness: approve / deny tool calls from a toast, question alerts, completion and error notices.",
@@ -6154,22 +7384,6 @@
     "githubUrl": "https://github.com/oxmumu3/dsh-incidental-learn"
   },
   {
-    "owner": "LarryE135",
-    "repo": "dsh-flash-presets",
-    "description": "降低 DeepSeek V4.1 Flash 的 Token 消耗（精简预设 + 计划模式 + 内置 Windows fl-bash）/ Raising token efficiency for DeepSeek V4.1 Flash without losing performance",
-    "category": "other",
-    "tags": [
-      "deepseek-harness-plugin",
-      "token-efficiency"
-    ],
-    "language": "JavaScript",
-    "stars": 258,
-    "updatedAt": "2026-12-04T01:19:12Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/LarryE135/dsh-flash-presets"
-  },
-  {
     "owner": "oxmumu3",
     "repo": "dot-memory",
     "description": "Dot 记忆总线 — Cross-agent local memory bus for DeepSeek Harness, Antigravity, Claude Code & Codex",
@@ -6197,8 +7411,8 @@
       "memory"
     ],
     "language": "JavaScript",
-    "stars": 215,
-    "updatedAt": "2026-12-02T14:01:35Z",
+    "stars": 216,
+    "updatedAt": "2026-12-04T02:42:59Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/Aik358/dsh-auto-memory"
@@ -6437,8 +7651,8 @@
       "dsh-external"
     ],
     "language": "TypeScript",
-    "stars": 5633,
-    "updatedAt": "2026-12-04T02:28:05Z",
+    "stars": 5632,
+    "updatedAt": "2026-12-04T03:12:37Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/bowenliang123/dsh-context"
@@ -7155,23 +8369,6 @@
     "githubUrl": "https://github.com/flymysql/dsh-remote"
   },
   {
-    "owner": "meka-im",
-    "repo": "google-trends-for-agent",
-    "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
-    "category": "agent-automation",
-    "tags": [
-      "ai-agents",
-      "apify",
-      "cli"
-    ],
-    "language": "TypeScript",
-    "stars": 186,
-    "updatedAt": "2026-12-04T01:40:43Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/meka-im/google-trends-for-agent"
-  },
-  {
     "owner": "SuperChipper",
     "repo": "dsh-dungeon-master",
     "description": "QQ Bot IM channel and D&D 5e Dungeon Master plugin for DeepSeek Harness (dsh)",
@@ -7697,21 +8894,6 @@
     "githubUrl": "https://github.com/BuvkB/dsh-vaultwarden"
   },
   {
-    "owner": "ChisaAlter",
-    "repo": "Wisle",
-    "description": "Wisle — Open-source community desktop client for DeepSeek Harness: code workbench, Project collaboration, Whale Bots, native acrylic glass & mobile remote. 基于 DeepSeek Harness 的开源社区桌面客户端。",
-    "category": "desktop-terminal",
-    "tags": [
-      "deepseek"
-    ],
-    "language": "JavaScript",
-    "stars": 212,
-    "updatedAt": "2026-12-03T01:23:15Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/ChisaAlter/Wisle"
-  },
-  {
     "owner": "VictorKozachek",
     "repo": "dsh-math",
     "description": "LaTeX in DeepSeek Harness chat: formulas in user messages, physics macro pack, mhchem, tidy parse errors (KaTeX)",
@@ -7837,8 +9019,8 @@
       "developer-tools"
     ],
     "language": "JavaScript",
-    "stars": 93706,
-    "updatedAt": "2026-12-04T02:41:45Z",
+    "stars": 93728,
+    "updatedAt": "2026-12-04T03:25:29Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
@@ -7937,22 +9119,6 @@
   },
   {
     "owner": "houyanchao",
-    "repo": "dsh-open-model",
-    "description": "DSH插件：为 DSH 提供免费模型，让 DSH 使用你的 ChatGPT 套餐额度。",
-    "category": "system",
-    "tags": [
-      "deepseek",
-      "deepseek-harness-plugin"
-    ],
-    "language": "JavaScript",
-    "stars": 1,
-    "updatedAt": "2026-11-27T13:43:17Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/houyanchao/dsh-open-model"
-  },
-  {
-    "owner": "houyanchao",
     "repo": "dsh-timeline",
     "description": "DSH 提效插件：时间轴导航、收藏文件夹、对话导出、提示词库、闪记。",
     "category": "other",
@@ -7966,6 +9132,22 @@
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/houyanchao/dsh-timeline"
+  },
+  {
+    "owner": "houyanchao",
+    "repo": "dsh-open-model",
+    "description": "DSH插件：为 DSH 提供免费模型，让 DSH 使用你的 ChatGPT 套餐额度。",
+    "category": "system",
+    "tags": [
+      "deepseek",
+      "deepseek-harness-plugin"
+    ],
+    "language": "JavaScript",
+    "stars": 1,
+    "updatedAt": "2026-11-27T13:43:17Z",
+    "status": "New",
+    "install": null,
+    "githubUrl": "https://github.com/houyanchao/dsh-open-model"
   },
   {
     "owner": "houyanchao",
@@ -8384,21 +9566,6 @@
     "githubUrl": "https://github.com/baihui3311/dsh-ems"
   },
   {
-    "owner": "seewhydee",
-    "repo": "dsh-emacs-bridge",
-    "description": "Deepseek Harness to Emacs bridge",
-    "category": "other",
-    "tags": [
-      "emacs"
-    ],
-    "language": "Emacs Lisp",
-    "stars": 6,
-    "updatedAt": "2026-12-01T22:06:33Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/seewhydee/dsh-emacs-bridge"
-  },
-  {
     "owner": "baihui3311",
     "repo": "dsh-gauge",
     "description": "DSH AI Gauge (personal edition) plugin for DeepSeek Harness — zero-dependency, local node:sqlite, offline-ready. 中文：本地AI检具管理，零外部依赖，断网可用，支持局域网多端扫码访问。",
@@ -8544,8 +9711,8 @@
       "cordis"
     ],
     "language": "JavaScript",
-    "stars": 622,
-    "updatedAt": "2026-12-04T02:25:49Z",
+    "stars": 623,
+    "updatedAt": "2026-12-04T02:46:29Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/WNLUO/dsh-mobile-plugin"
@@ -8676,23 +9843,6 @@
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/oldfe12138/dsh-wechat-bot"
-  },
-  {
-    "owner": "LiuShi611",
-    "repo": "dsh-project-flow",
-    "description": "Four-stage gated workflow for DeepSeek Harness: requirement, plan, build, QA — each stage in its own subagent session, with intent gate, watchdog, snapshot rollback and per-model cost accounting.",
-    "category": "agent-automation",
-    "tags": [
-      "agent",
-      "deepseek",
-      "workflow"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-03T15:24:18Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/LiuShi611/dsh-project-flow"
   },
   {
     "owner": "Greatbeing",
@@ -9015,32 +10165,6 @@
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/tingly-dev/tingly-box"
-  },
-  {
-    "owner": "xinhailaopo",
-    "repo": "dsh-dl-router-go",
-    "description": "DSH 下载插件：下载前并发实测各渠道最快通路，再分段并发下载（断点续传 + 摘要校验）。",
-    "category": "agent-automation",
-    "tags": [],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-03T15:26:33Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/xinhailaopo/dsh-dl-router-go"
-  },
-  {
-    "owner": "Yiklek",
-    "repo": "dsh-web-profile",
-    "description": "No repository description is available yet.",
-    "category": "web-ui",
-    "tags": [],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-11-12T07:39:55Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/Yiklek/dsh-web-profile"
   },
   {
     "owner": "lingda-ai",
@@ -9542,8 +10666,8 @@
       "ai-memory"
     ],
     "language": "JavaScript",
-    "stars": 394,
-    "updatedAt": "2026-12-04T02:19:59Z",
+    "stars": 396,
+    "updatedAt": "2026-12-04T03:06:20Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/Windsander/Mebular"
@@ -9656,8 +10780,8 @@
       "automation"
     ],
     "language": "Python",
-    "stars": 2411,
-    "updatedAt": "2026-12-04T01:44:48Z",
+    "stars": 2412,
+    "updatedAt": "2026-12-04T03:18:33Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/sixtysevenlf/dsh-blender-plugin"
@@ -9678,23 +10802,6 @@
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/zhz-viads/dsh-local-bridge"
-  },
-  {
-    "owner": "tw93",
-    "repo": "Mole",
-    "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
-    "category": "desktop-terminal",
-    "tags": [
-      "analyzer",
-      "appcleaner",
-      "clean"
-    ],
-    "language": "Shell",
-    "stars": 77091,
-    "updatedAt": "2026-12-04T02:38:08Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/tw93/Mole"
   },
   {
     "owner": "HLhhh",
@@ -9778,22 +10885,6 @@
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/YINyang-Taiji/dsh-duo-review"
-  },
-  {
-    "owner": "lvrayman",
-    "repo": "dsh-worktree-groups",
-    "description": "DeepSeek Harness 插件：接管侧栏工作区列表（sidebar.workspaces），把会话按「项目 → Git Worktree → 会话」三级分组管理。",
-    "category": "other",
-    "tags": [
-      "git-worktree",
-      "worktree"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-11-22T05:33:35Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/lvrayman/dsh-worktree-groups"
   },
   {
     "owner": "zxl176463834",
@@ -11924,23 +13015,6 @@
     "githubUrl": "https://github.com/flyyly/dsh-codexUI-style"
   },
   {
-    "owner": "NekroAI",
-    "repo": "nekro-nxt",
-    "description": "NekroNXT：基于 DeepSeek Harness（DSH）的多平台群聊智能体系统｜A DSH-powered multi-platform group-chat agent system",
-    "category": "agent-automation",
-    "tags": [
-      "ai-agents",
-      "cordis",
-      "desktop-app"
-    ],
-    "language": "TypeScript",
-    "stars": 48,
-    "updatedAt": "2026-11-26T04:32:19Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/NekroAI/nekro-nxt"
-  },
-  {
     "owner": "Closegamer",
     "repo": "universal-llm-prompt-anonymizer-dsh",
     "description": "Universal LLM Prompt Anonymizer for DeepSeek Harness: local PII proxy for cloud LLMs.",
@@ -12044,23 +13118,6 @@
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/Ailirag/dsh-antigravity-acp"
-  },
-  {
-    "owner": "nia-teams",
-    "repo": "agent-bridge",
-    "description": "Connect external AI coding Agents (Claude Code, Codex, WorkBuddy, Doubao, DSH, Antigravity, Factory Droid) to Nia Teams as two-way group chat participants with signed TaskBar approvals.",
-    "category": "agent-automation",
-    "tags": [
-      "acp",
-      "agent-client-protocol",
-      "ai-agents"
-    ],
-    "language": "TypeScript",
-    "stars": 4,
-    "updatedAt": "2026-11-26T04:07:20Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/nia-teams/agent-bridge"
   },
   {
     "owner": "StarRob1n",
@@ -12764,23 +13821,6 @@
     "githubUrl": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare"
   },
   {
-    "owner": "Chenamel",
-    "repo": "deterministic-pixel-art",
-    "description": "Editable pixel-art PNGs for AI agents and game developers: sprites, UI, named atlases, precise edits and verified pixel changes.",
-    "category": "agent-automation",
-    "tags": [
-      "agent-skills",
-      "ai-agents",
-      "codex"
-    ],
-    "language": "Python",
-    "stars": 16,
-    "updatedAt": "2026-11-17T14:59:31Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/Chenamel/deterministic-pixel-art"
-  },
-  {
     "owner": "elysia395",
     "repo": "dsh-wallpaper-engine",
     "description": "把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；iOS 风格液态玻璃 UI 高度自定义，遮挡暂停省电、ffmpeg 帧率上限转码、系统音频频谱与 Now Playing、自定义上传与自动轮播；设置存宿主端，对 agent 零 token 开销。Windows / macOS / Linux 三平台原生（同一个包、同一条命令）。",
@@ -12791,8 +13831,8 @@
       "liquid-glass"
     ],
     "language": "JavaScript",
-    "stars": 8748,
-    "updatedAt": "2026-12-04T02:37:08Z",
+    "stars": 8751,
+    "updatedAt": "2026-12-04T03:08:02Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/elysia395/dsh-wallpaper-engine"
@@ -12855,8 +13895,8 @@
       "ai-agents"
     ],
     "language": "TypeScript",
-    "stars": 2,
-    "updatedAt": "2026-12-03T08:41:25Z",
+    "stars": 3,
+    "updatedAt": "2026-12-04T03:16:35Z",
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/noegenesis-lab/harness"
@@ -13670,8 +14710,8 @@
       "dsh-plugins"
     ],
     "language": "TypeScript",
-    "stars": 299,
-    "updatedAt": "2026-12-02T15:40:14Z",
+    "stars": 301,
+    "updatedAt": "2026-12-04T03:11:50Z",
     "status": "Popular",
     "install": null,
     "githubUrl": "https://github.com/MichengAI/dsh-agency-agents"
@@ -14384,21 +15424,6 @@
     "githubUrl": "https://github.com/Neflibata02/dsh-Obsidian-Prism"
   },
   {
-    "owner": "charles-fin-leo-mc",
-    "repo": "dsh-skin-liquid-pistachio",
-    "description": "液态玻璃马卡龙主题 for DeepSeek Harness · 三套配色 + 昼夜双模式",
-    "category": "web-ui",
-    "tags": [
-      "dsh-plugins"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-03T02:44:33Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/charles-fin-leo-mc/dsh-skin-liquid-pistachio"
-  },
-  {
     "owner": "Han-1413141",
     "repo": "dsh-cost-meter",
     "description": "Cost tracking for DeepSeek Harness: session and model costs, token usage, budgets, provider balances, and coding-plan quotas. Bilingual English/Chinese UI.",
@@ -15005,1022 +16030,5 @@
     "status": "New",
     "install": null,
     "githubUrl": "https://github.com/abm9111/dsh-hardening-kit"
-  },
-  {
-    "owner": "sdegongzuo",
-    "repo": "dsh-webops-plugin",
-    "description": "DeepSeek Harness 客户端网页操作与调试插件：多会话、新窗口、多标签页调试和操作网页",
-    "category": "agent-automation",
-    "tags": [
-      "browser-automation",
-      "cdp"
-    ],
-    "language": "TypeScript",
-    "stars": 0,
-    "updatedAt": "2026-11-04T04:16:36Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/sdegongzuo/dsh-webops-plugin"
-  },
-  {
-    "owner": "fractalsynapse",
-    "repo": "dsh-chapters",
-    "description": "Lossless conversation compaction for DeepSeek Harness: fork instead of rewrite, keep the cache, share the history.",
-    "category": "memory-knowledge",
-    "tags": [
-      "context-management",
-      "cordis-plugin",
-      "knowledge-base"
-    ],
-    "language": "TypeScript",
-    "stars": 1,
-    "updatedAt": "2026-11-07T16:58:58Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/fractalsynapse/dsh-chapters"
-  },
-  {
-    "owner": "huyuanxin",
-    "repo": "dsh-doc-anchor-viewer",
-    "description": "No repository description is available yet.",
-    "category": "other",
-    "tags": [],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-11-26T03:22:26Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/huyuanxin/dsh-doc-anchor-viewer"
-  },
-  {
-    "owner": "North40404",
-    "repo": "dsh-podbridge",
-    "description": "DSH 插件：把 Pod 中继的消息接进 DSH 会话；群聊带规则层与 group_say 工具",
-    "category": "agent-automation",
-    "tags": [
-      "agent",
-      "bridge",
-      "group-chat"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-02T16:31:57Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/North40404/dsh-podbridge"
-  },
-  {
-    "owner": "jkin8010",
-    "repo": "dsh-code-review",
-    "description": "基于 alibaba/open-code-review 的 DeepSeek Harness 代码评审插件：当前改动/提交/分支、项目架构、代码模块与信息流业务工作流四类评审，实时进度与动态、GitHub 风格提交热力图与项目/模块统计。Apache-2.0。",
-    "category": "tools",
-    "tags": [
-      "ai-code-review",
-      "architecture-review",
-      "code-review"
-    ],
-    "language": "JavaScript",
-    "stars": 2,
-    "updatedAt": "2026-11-12T13:07:20Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/jkin8010/dsh-code-review"
-  },
-  {
-    "owner": "ShawnRen57",
-    "repo": "dsh-whale-trail",
-    "description": "鲸迹 · Whale Trail for DeepSeek Harness — 91 achievement badges, 160 collectible marine species, and a pixel aquarium with 2027 seasonal stamps and shop decorations.",
-    "category": "other",
-    "tags": [
-      "achievements",
-      "badges",
-      "whale-trail"
-    ],
-    "language": "TypeScript",
-    "stars": 4,
-    "updatedAt": "2026-12-02T12:41:27Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/ShawnRen57/dsh-whale-trail"
-  },
-  {
-    "owner": "TJC326",
-    "repo": "dsh-liangpv-time",
-    "description": "A 22px titlebar pill for DSH: shows 梁文峰时间 during Beijing work hours and 梁文谷时间 otherwise.",
-    "category": "other",
-    "tags": [
-      "beijing-time",
-      "titlebar"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-03T10:54:30Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/TJC326/dsh-liangpv-time"
-  },
-  {
-    "owner": "l246804",
-    "repo": "dsh-pstack",
-    "description": "pstack for DeepSeek Harness: rigorous agent workflows ported from cursor/plugins.",
-    "category": "agent-automation",
-    "tags": [
-      "deepseek",
-      "dsh-pstack",
-      "pstack"
-    ],
-    "language": "TypeScript",
-    "stars": 55,
-    "updatedAt": "2026-12-03T12:30:04Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/l246804/dsh-pstack"
-  },
-  {
-    "owner": "yyywaiwaiwia",
-    "repo": "dsh-chat-scroll-lock",
-    "description": "DeepSeek Harness 对话流小鲸鱼角标：中途插话标米饭碗、最终回答标蓝鲸鱼并钉在顶部，附「转到」按钮一键回到回答开头。",
-    "category": "web-ui",
-    "tags": [
-      "chat-ui",
-      "dsh-bundle",
-      "first-line"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-02T15:45:10Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/yyywaiwaiwia/dsh-chat-scroll-lock"
-  },
-  {
-    "owner": "weilai5201314",
-    "repo": "dsh-mcp-bridge",
-    "description": "External Agent MCP bridge & native control panel for DeepSeek Harness (DSH)",
-    "category": "agent-automation",
-    "tags": [
-      "ai-agents",
-      "mcp-server",
-      "model-context-protocol"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-03T10:16:31Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/weilai5201314/dsh-mcp-bridge"
-  },
-  {
-    "owner": "mizuki5101",
-    "repo": "dsh-circuit-lab",
-    "description": "你画，我不猜 — DSH 电路插件：把题目照片翻成可人工修正的网表，用 sympy 出解。不生成提示词、不给解题指令。",
-    "category": "web-ui",
-    "tags": [
-      "circuit",
-      "netlist",
-      "sympy"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-02T11:41:42Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/mizuki5101/dsh-circuit-lab"
-  },
-  {
-    "owner": "Yocaihua8",
-    "repo": "dsh-repowiki",
-    "description": "Generates a multi-page, source-backed wiki and knowledge cards for local repositories inside a native DSH panel.",
-    "category": "memory-knowledge",
-    "tags": [
-      "repowiki"
-    ],
-    "language": "TypeScript",
-    "stars": 0,
-    "updatedAt": "2026-12-03T10:01:41Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/Yocaihua8/dsh-repowiki"
-  },
-  {
-    "owner": "hestudio-community",
-    "repo": "dsh-plugin-workspace-browser",
-    "description": "No repository description is available yet.",
-    "category": "web-ui",
-    "tags": [],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-11-23T09:39:34Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/hestudio-community/dsh-plugin-workspace-browser"
-  },
-  {
-    "owner": "miuzel",
-    "repo": "dsh-graph",
-    "description": "把工作组织成目标看板的 DeepSeek Harness (dsh) 插件：目标 / 判据 / 上下文卡片 / 执行 attempt 的二维泳道看板，数据以文件+事件流落在 .dsh-graph · Goal-kanban plugin for DeepSeek Harness",
-    "category": "agent-automation",
-    "tags": [
-      "agent-orchestration",
-      "ai-agents",
-      "deepseek"
-    ],
-    "language": "TypeScript",
-    "stars": 29,
-    "updatedAt": "2026-12-04T00:27:29Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/miuzel/dsh-graph"
-  },
-  {
-    "owner": "xiray-xia",
-    "repo": "dsh-remote-vs",
-    "description": "VSCode-style remote SSH development for DSH: host manager, helper deploy pipeline, remote files/terminal/git, transparent remote execution.",
-    "category": "desktop-terminal",
-    "tags": [
-      "deepseek",
-      "remote-development",
-      "ssh"
-    ],
-    "language": "JavaScript",
-    "stars": 9,
-    "updatedAt": "2026-12-01T01:48:00Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/xiray-xia/dsh-remote-vs"
-  },
-  {
-    "owner": "zhang-1239",
-    "repo": "dsh-yoyo-bubbles",
-    "description": "No repository description is available yet.",
-    "category": "other",
-    "tags": [],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-03T10:35:03Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/zhang-1239/dsh-yoyo-bubbles"
-  },
-  {
-    "owner": "CJYLZS",
-    "repo": "dsh-task-inbox",
-    "description": "Turn a DeepSeek Harness conversation into a file-driven worker for another agent: tasks arrive as files, the harness does the work, and only the summary goes back.",
-    "category": "agent-automation",
-    "tags": [
-      "antigravity",
-      "claude-code",
-      "codex"
-    ],
-    "language": "TypeScript",
-    "stars": 1,
-    "updatedAt": "2026-12-04T01:33:12Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/CJYLZS/dsh-task-inbox"
-  },
-  {
-    "owner": "yinsiyuan83",
-    "repo": "dsh-plugin-skill-library",
-    "description": "Classified Chinese skill catalogue under the composer; regenerates on change and auto-translates new skills.",
-    "category": "other",
-    "tags": [],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-11-27T11:41:27Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/yinsiyuan83/dsh-plugin-skill-library"
-  },
-  {
-    "owner": "pscly",
-    "repo": "dsh-sub2api",
-    "description": "DeepSeek Harness (DSH) 接入 Psapi 中转站：装完在设置里填一次账号，自动建密钥、同步模型、显示余额与充值入口。",
-    "category": "tools",
-    "tags": [
-      "llm-gateway",
-      "openai-compatible",
-      "psapi"
-    ],
-    "language": "JavaScript",
-    "stars": 16,
-    "updatedAt": "2026-12-03T12:27:25Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/pscly/dsh-sub2api"
-  },
-  {
-    "owner": "27painter",
-    "repo": "dsh-nx",
-    "description": "Siemens NX 2406 / 2506 / 12 for DeepSeek Harness and Codex: an executor that judges a journal run, a release-aware probe, and 16 typed tools.",
-    "category": "tools",
-    "tags": [
-      "cad",
-      "mcp",
-      "nxopen"
-    ],
-    "language": "Python",
-    "stars": 2,
-    "updatedAt": "2026-11-17T08:56:08Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/27painter/dsh-nx"
-  },
-  {
-    "owner": "airainal",
-    "repo": "dsh-edge-companion",
-    "description": "Connects DeepSeek Harness to the user's logged-in Microsoft Edge: local bridge, MV3 side panel, and real-tab control over CDP.",
-    "category": "other",
-    "tags": [],
-    "language": "JavaScript",
-    "stars": 5,
-    "updatedAt": "2026-12-02T12:54:33Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/airainal/dsh-edge-companion"
-  },
-  {
-    "owner": "chenxiachan",
-    "repo": "thoughtdag",
-    "description": "Your thinking deserves a map: an infinite canvas where LLM conversations grow into an editable thought graph. Wires are the context.",
-    "category": "agent-automation",
-    "tags": [
-      "agentic-search",
-      "ai-tools",
-      "context-engineering"
-    ],
-    "language": "TypeScript",
-    "stars": 823,
-    "updatedAt": "2026-12-03T20:19:24Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/chenxiachan/thoughtdag"
-  },
-  {
-    "owner": "Nwflower",
-    "repo": "dsh-claude-style",
-    "description": "Claude Code Desktop theme for DeepSeek Harness｜ 为 DeepSeek Harness 复刻 Claude Code Desktop 风格与交互体验的主题插件",
-    "category": "web-ui",
-    "tags": [
-      "anthropic",
-      "claude",
-      "claude-code"
-    ],
-    "language": "TypeScript",
-    "stars": 776,
-    "updatedAt": "2026-12-03T15:13:14Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/Nwflower/dsh-claude-style"
-  },
-  {
-    "owner": "lilac1395",
-    "repo": "dsh-video-lecture-note",
-    "description": "DeepSeek Harness 插件：把 B 站 / YouTube 学习视频整理成带图讲义，字幕与语音识别全部在本机完成",
-    "category": "vision-multimodal",
-    "tags": [
-      "bilibili",
-      "lecture-notes",
-      "ocr"
-    ],
-    "language": "Python",
-    "stars": 2,
-    "updatedAt": "2026-12-03T10:40:14Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/lilac1395/dsh-video-lecture-note"
-  },
-  {
-    "owner": "Darianliu23",
-    "repo": "dsh-stardew-blind-whale-farmer",
-    "description": "大肥鱼种白饭 Blind Whale Farmer: let DeepSeek play Stardew Valley without a vision model (SMAPI mod + MCP + DSH plugin)",
-    "category": "vision-multimodal",
-    "tags": [
-      "deepseek",
-      "mcp",
-      "smapi"
-    ],
-    "language": "C#",
-    "stars": 44,
-    "updatedAt": "2026-12-02T01:14:33Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/Darianliu23/dsh-stardew-blind-whale-farmer"
-  },
-  {
-    "owner": "DBinK",
-    "repo": "dbk-skills",
-    "description": "面向代码质量、工程安全与人机权责边界的 Agent Skills 集合（涵盖协作守则、Git/PR 工作流、Python 与 Rust 门禁）。 | Agent Skills for code quality, human-in-the-loop safety, Git/PR workflows, and Python/Rust gates across any AI coding agent.",
-    "category": "agent-automation",
-    "tags": [
-      "agent-skills",
-      "agents",
-      "ai"
-    ],
-    "language": "Python",
-    "stars": 4,
-    "updatedAt": "2026-11-25T09:46:47Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/DBinK/dbk-skills"
-  },
-  {
-    "owner": "JYXxXYXxX",
-    "repo": "dsh-connect-doubao-bili",
-    "description": "Fork of dsh-connect-doubao-plus that tunnels Doubao chat requests through the local bili proxy so they are attributed to the current DeepSeek Harness session and qualify for context compression, keeping the upstream scan-login session and quota dashboard.",
-    "category": "memory-knowledge",
-    "tags": [
-      "doubao"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-03T10:22:37Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/JYXxXYXxX/dsh-connect-doubao-bili"
-  },
-  {
-    "owner": "L1daye",
-    "repo": "dsh-m3e-mcp",
-    "description": "Bridges the official @m3e/mcp catalog server into DeepSeek Harness: six MCP tools behind a switch that leaves 0 tools and 0 processes when off. Ships a vendored M3E Studio.",
-    "category": "memory-knowledge",
-    "tags": [
-      "m3e",
-      "m3e-studio",
-      "material-3"
-    ],
-    "language": "JavaScript",
-    "stars": 1,
-    "updatedAt": "2026-12-03T06:03:28Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/L1daye/dsh-m3e-mcp"
-  },
-  {
-    "owner": "Nana7mi0721",
-    "repo": "anima-style-lora-workflow-bundle",
-    "description": "DeepSeek Harness 插件包：Anima 风格 LoRA 数据集全流程引擎，覆盖抓图下载 → 去重筛选 → 文字检测修补 → 重排编号 → 打标洗标 → 训练配置。自带 anima_status/anima_stage/anima_job/anima_doctor 四个工具、Agent 预设与图形设置页，另有一套可脱离 DSH 独立运行的 15 阶段 Python CLI。",
-    "category": "agent-automation",
-    "tags": [
-      "agent-preset",
-      "anima",
-      "captioning"
-    ],
-    "language": "Python",
-    "stars": 1,
-    "updatedAt": "2026-11-18T02:09:35Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/Nana7mi0721/anima-style-lora-workflow-bundle"
-  },
-  {
-    "owner": "xlcongi",
-    "repo": "fee-attribution-mcp",
-    "description": "A股交易费用归因 MCP 插件：逐笔拆解佣金、印花税、过户费，并按券商交割单对账。DSH 插件，费率可配置。",
-    "category": "other",
-    "tags": [
-      "a-share",
-      "cordis",
-      "fees"
-    ],
-    "language": "Python",
-    "stars": 0,
-    "updatedAt": "2026-11-30T05:53:23Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/xlcongi/fee-attribution-mcp"
-  },
-  {
-    "owner": "hui-xu-ai",
-    "repo": "wensu",
-    "description": "文溯 · wensu   为Codex、DeepSeek Harness等提供文献自动检索和全文阅读 MCP 服务：微内核 + 渠道插件（支持知网/Web of Science文献检索），不下载全文、不做第三方入库。！！！注意不要用机构或大学的IP自动化访问这些网站，可能面临来自他们的处罚！！！",
-    "category": "web-ui",
-    "tags": [
-      "academic-search",
-      "bibliography",
-      "browser-extension"
-    ],
-    "language": "HTML",
-    "stars": 0,
-    "updatedAt": "2026-12-02T05:49:00Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/hui-xu-ai/wensu"
-  },
-  {
-    "owner": "JYXxXYXxX",
-    "repo": "dsh-connect-minimaxcode-bili",
-    "description": "Fork of dsh-connect-minimaxcode that tunnels MiniMax Code chat requests through the local bili proxy so they are attributed to the current DeepSeek Harness session and qualify for context compression, keeping the upstream local login-state credentials.",
-    "category": "memory-knowledge",
-    "tags": [
-      "minimax"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-03T10:22:32Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/JYXxXYXxX/dsh-connect-minimaxcode-bili"
-  },
-  {
-    "owner": "JYXxXYXxX",
-    "repo": "dsh-connect-trae-bili",
-    "description": "Fork of dsh-connect-trae-models that tunnels Trae chat requests through the local bili proxy so they are attributed to the current DeepSeek Harness session and qualify for context compression, keeping the upstream multi-account credential pool.",
-    "category": "memory-knowledge",
-    "tags": [
-      "trae"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-03T10:22:34Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/JYXxXYXxX/dsh-connect-trae-bili"
-  },
-  {
-    "owner": "JYXxXYXxX",
-    "repo": "dsh-connect-qoder-bili",
-    "description": "Fork of dsh-connect-qoder that tunnels Qoder chat requests through the local bili proxy so they are attributed to the current DeepSeek Harness session and qualify for context compression.",
-    "category": "memory-knowledge",
-    "tags": [
-      "qoder"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-03T10:22:30Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/JYXxXYXxX/dsh-connect-qoder-bili"
-  },
-  {
-    "owner": "EoLW",
-    "repo": "dsh-selection-explainer",
-    "description": "Explain a selected term in a small card, without writing to the conversation",
-    "category": "other",
-    "tags": [],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-03T10:17:23Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/EoLW/dsh-selection-explainer"
-  },
-  {
-    "owner": "crazywoola",
-    "repo": "dsh-balance",
-    "description": "DeepSeek Harness balance plugin for the Settings page",
-    "category": "other",
-    "tags": [
-      "dsh-plugins"
-    ],
-    "language": "TypeScript",
-    "stars": 29,
-    "updatedAt": "2026-12-01T05:56:11Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/crazywoola/dsh-balance"
-  },
-  {
-    "owner": "shenbimicro233",
-    "repo": "dsh-simpfun-helper",
-    "description": "一款将简幻欢搬进DeepSeek Harness的DSH插件",
-    "category": "other",
-    "tags": [
-      "dsh-plugins"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-03T10:12:01Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/shenbimicro233/dsh-simpfun-helper"
-  },
-  {
-    "owner": "JoblessJoe",
-    "repo": "smart-compaction",
-    "description": "Let the dsh model compact its own context at a safe point (compact_now) and see real token usage (context_status).",
-    "category": "agent-automation",
-    "tags": [
-      "compaction",
-      "context-management",
-      "llm-agents"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-02T12:53:36Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/JoblessJoe/smart-compaction"
-  },
-  {
-    "owner": "specstream",
-    "repo": "specstream-tools",
-    "description": "The live web data engine. Search API: the most accurate web search API in the world, $5 per 1,000 searches (specstream.ai/benchmarks). Extract API: $0.80 per 1,000 pages. Deep Search: structured rows.",
-    "category": "agent-automation",
-    "tags": [
-      "agent-skills",
-      "ai-agents",
-      "chatgpt-apps"
-    ],
-    "language": "Python",
-    "stars": 0,
-    "updatedAt": "2026-11-13T05:43:38Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/specstream/specstream-tools"
-  },
-  {
-    "owner": "yu-bobo",
-    "repo": "dsh-dev-tools",
-    "description": "DeepSeek Harness plugin: developer utilities with pinable sidebar tabs and agent tools",
-    "category": "agent-automation",
-    "tags": [],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-11-19T09:46:40Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/yu-bobo/dsh-dev-tools"
-  },
-  {
-    "owner": "ada87",
-    "repo": "dsh-tag",
-    "description": "Color tags for DSH sessions and workspaces: context-menu tags, colored titles, a sidebar filter bar, and 8 UI languages.",
-    "category": "web-ui",
-    "tags": [
-      "filter",
-      "plugin",
-      "sidebar"
-    ],
-    "language": "JavaScript",
-    "stars": 1,
-    "updatedAt": "2026-11-17T02:35:38Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/ada87/dsh-tag"
-  },
-  {
-    "owner": "xiaobaga281",
-    "repo": "dsh-goal-iteration",
-    "description": "DSH 目标自迭代插件：锚点逐字不改，轮末由独立验证器对照锚点审计，通过才收工、未通过自动续轮。 · Goal self-iteration for DeepSeek Harness: verbatim anchor, per-round independent verifier, auto-continue until it passes.",
-    "category": "other",
-    "tags": [
-      "goal",
-      "iteration",
-      "self-iteration"
-    ],
-    "language": "JavaScript",
-    "stars": 1,
-    "updatedAt": "2026-12-02T14:18:37Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/xiaobaga281/dsh-goal-iteration"
-  },
-  {
-    "owner": "xiaobaga281",
-    "repo": "dsh-native-uia",
-    "description": "御屏 · DSH 桌面操控插件：以 Windows UI Automation 控件树为主通道，纯文本模型即可操控桌面，后台投递动作、批量执行、逐步校验与配方回放",
-    "category": "agent-automation",
-    "tags": [
-      "computer-use",
-      "cordis",
-      "dsh-pack"
-    ],
-    "language": "JavaScript",
-    "stars": 1,
-    "updatedAt": "2026-12-02T14:17:48Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/xiaobaga281/dsh-native-uia"
-  },
-  {
-    "owner": "white-gamerzzz",
-    "repo": "dsh-agent-team-autonomy",
-    "description": "多 Agent / 多仓库编排层：一个仓库一个项目主管（Agent 或 Bot）——台账、worktree 副本、机器门与独立审校、合并闸、主管记忆锚点、现场看板、跨会话投递。",
-    "category": "agent-automation",
-    "tags": [
-      "multi-agent",
-      "multi-repo",
-      "orchestration"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-02T11:08:21Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/white-gamerzzz/dsh-agent-team-autonomy"
-  },
-  {
-    "owner": "GooDAnDReaDY",
-    "repo": "dsh-gitea",
-    "description": "Gitea/Forgejo toolkit for DeepSeek Harness: issues, PRs, CI, releases, operations",
-    "category": "tools",
-    "tags": [],
-    "language": "JavaScript",
-    "stars": 8,
-    "updatedAt": "2026-11-23T08:57:03Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/GooDAnDReaDY/dsh-gitea"
-  },
-  {
-    "owner": "Nana7mi0721",
-    "repo": "dsh-comfyui-agent",
-    "description": "DSH（DeepSeek Harness）ComfyUI 插件：让 Agent 直接驱动本机 ComfyUI 出图 —— 文生图/图生图、跑画布工作流、节点与模型查询、看图与上传，兼容 DSH 0.2.0-rc.2。",
-    "category": "agent-automation",
-    "tags": [
-      "ai-agent",
-      "automation",
-      "comfyui"
-    ],
-    "language": "JavaScript",
-    "stars": 2,
-    "updatedAt": "2026-11-09T14:59:52Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/Nana7mi0721/dsh-comfyui-agent"
-  },
-  {
-    "owner": "OrdinaryTu",
-    "repo": "dsh-sts2",
-    "description": "Play Slay the Spire 2 through the STS2 AI Agent local HTTP API: state/action tools, autofight, and a persistent autoplay runner.",
-    "category": "agent-automation",
-    "tags": [
-      "autoplay",
-      "slay-the-spire-2",
-      "sts2"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-11-20T09:19:01Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/OrdinaryTu/dsh-sts2"
-  },
-  {
-    "owner": "ye001991g",
-    "repo": "dsh-plugin-stars",
-    "description": "DSH plugin market index (format 1) enriched with GitHub stars and npm downloads - refreshed daily",
-    "category": "other",
-    "tags": [
-      "plugin-market"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-11-12T14:40:14Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/ye001991g/dsh-plugin-stars"
-  },
-  {
-    "owner": "agentscope-ai",
-    "repo": "ReMe",
-    "description": "ReMe: Memory Management Kit for Agents - Remember Me, Refine Me.",
-    "category": "agent-automation",
-    "tags": [
-      "agent",
-      "ai-agents",
-      "hermes-plugin"
-    ],
-    "language": "Python",
-    "stars": 3887,
-    "updatedAt": "2026-12-03T09:50:43Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/agentscope-ai/ReMe"
-  },
-  {
-    "owner": "luzi2333",
-    "repo": "ppt-cn",
-    "description": "中文 PPT 技能：按「人味」标准写文案，产出真实 .pptx。含 13 条语言黑名单与一个成品扫描器。",
-    "category": "other",
-    "tags": [],
-    "language": "Python",
-    "stars": 0,
-    "updatedAt": "2026-12-03T09:30:50Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/luzi2333/ppt-cn"
-  },
-  {
-    "owner": "huguangyu666",
-    "repo": "open-source-first-skill",
-    "description": "Pragmatic Anti-Wheel-Reinvention Protocol for AI Coding Agents: Research First, Open-Source Ethics, and Tokenomics Advantage.",
-    "category": "agent-automation",
-    "tags": [
-      "dsh-plugins",
-      "dsh-skill",
-      "skills"
-    ],
-    "language": "Unknown",
-    "stars": 2,
-    "updatedAt": "2026-09-15T11:11:29Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/huguangyu666/open-source-first-skill"
-  },
-  {
-    "owner": "terry2010",
-    "repo": "dsh-rss-news-daily",
-    "description": "dsh 插件：RSS 订阅 + AI 每日精选/时段快报 —— 侧栏新闻阅读器",
-    "category": "other",
-    "tags": [
-      "ai",
-      "cordis",
-      "digest"
-    ],
-    "language": "JavaScript",
-    "stars": 3,
-    "updatedAt": "2026-12-03T14:19:14Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/terry2010/dsh-rss-news-daily"
-  },
-  {
-    "owner": "museav-ai",
-    "repo": "dsh-museav-assets",
-    "description": "DeepSeek Harness 素材浏览插件：按工作区查看 MUSE AV 素材与出图记录，复制素材直链。DSH asset browser for MUSE AV workspaces, image libraries and generation history.",
-    "category": "web-ui",
-    "tags": [
-      "ai-tools",
-      "asset-browser",
-      "cli-integration"
-    ],
-    "language": "JavaScript",
-    "stars": 1,
-    "updatedAt": "2026-11-18T06:02:26Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/museav-ai/dsh-museav-assets"
-  },
-  {
-    "owner": "deepseekv41flash1017",
-    "repo": "deepseek-v4-1-1017-flash",
-    "description": "deepseek-v4-1-1017-flash runs the DeepSeek V4.1 1017 Flash model in a local desktop chat pane with 1M-token thread routing, raw vision inputs, OpenRouter fallback, and Ollama sessions.",
-    "category": "agent-automation",
-    "tags": [
-      "deep-seek",
-      "deepseek-4-api",
-      "deepseek-ai"
-    ],
-    "language": "TypeScript",
-    "stars": 1,
-    "updatedAt": "2026-12-03T15:41:32Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/deepseekv41flash1017/deepseek-v4-1-1017-flash"
-  },
-  {
-    "owner": "ligengxs",
-    "repo": "mobile-sidebar",
-    "description": "No repository description is available yet.",
-    "category": "other",
-    "tags": [],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-11-29T04:51:43Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/ligengxs/mobile-sidebar"
-  },
-  {
-    "owner": "huangziyuan-general",
-    "repo": "dsh-novel-forge",
-    "description": "AI 写长篇的四个死法：设定崩、看不见前文、水文超字数、满屏 AI 味——这个插件全用代码堵死。细纲不批准就不给写章，设定改值直接拒绝，重复句段机审拦下，八维去 AI 味扫描零 token。右侧栏锻炉面板带听书、全书体检、批量起草断点续跑；24 个 novel_* 工具，你只管讲故事，把关交给代码。Novel-writing guardrails plugin for DeepSeek Harness (DSH).",
-    "category": "tools",
-    "tags": [
-      "ai-writing",
-      "chinese",
-      "deepseek"
-    ],
-    "language": "JavaScript",
-    "stars": 55,
-    "updatedAt": "2026-12-03T15:35:20Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/huangziyuan-general/dsh-novel-forge"
-  },
-  {
-    "owner": "MUYU46548",
-    "repo": "dsh-fangcun",
-    "description": "方寸（Tegula）的附属项目，专用DSH插件，适用于DeepSeek Harness。",
-    "category": "other",
-    "tags": [
-      "ronghua-project"
-    ],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-11-27T02:16:18Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/MUYU46548/dsh-fangcun"
-  },
-  {
-    "owner": "lemoncat7",
-    "repo": "dsh-ssh",
-    "description": "SSH sessions, SFTP, terminals, proxies and port forwarding for DeepSeek Harness",
-    "category": "desktop-terminal",
-    "tags": [
-      "ssh"
-    ],
-    "language": "TypeScript",
-    "stars": 12,
-    "updatedAt": "2026-11-25T03:30:39Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/lemoncat7/dsh-ssh"
-  },
-  {
-    "owner": "tanle-mtr",
-    "repo": "dsh-plogin-plugin-recommender",
-    "description": "The most comprehensive AI-curated list of DeepSeek Harness (DSH) plugins - 190+ plugins, 12 categories, updated hourly by AI.",
-    "category": "agent-automation",
-    "tags": [
-      "ai-agents",
-      "awesome-list",
-      "coding-agents"
-    ],
-    "language": "JavaScript",
-    "stars": 3,
-    "updatedAt": "2026-11-12T10:28:53Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/tanle-mtr/dsh-plogin-plugin-recommender"
-  },
-  {
-    "owner": "terry2010",
-    "repo": "dsh-loop-recover",
-    "description": "A guard for DeepSeek Harness: stops model repeat loops mid-stream, prunes and compacts context, then resumes the task.",
-    "category": "memory-knowledge",
-    "tags": [
-      "cordis",
-      "llm",
-      "plugin"
-    ],
-    "language": "JavaScript",
-    "stars": 1,
-    "updatedAt": "2026-11-11T16:57:18Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/terry2010/dsh-loop-recover"
-  },
-  {
-    "owner": "Roland0511",
-    "repo": "dsh-marktext",
-    "description": "MarkText (muya) WYSIWYG Markdown editor for the DeepSeek Harness right sidebar",
-    "category": "files-content",
-    "tags": [
-      "markdown",
-      "marktext"
-    ],
-    "language": "JavaScript",
-    "stars": 488,
-    "updatedAt": "2026-12-03T16:42:03Z",
-    "status": "Popular",
-    "install": null,
-    "githubUrl": "https://github.com/Roland0511/dsh-marktext"
-  },
-  {
-    "owner": "huk-dsh",
-    "repo": "dsh-proxy-settings",
-    "description": "Process-wide HTTP proxy settings for DeepSeek Harness, with a status page and connectivity probe.",
-    "category": "other",
-    "tags": [],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-02T08:55:32Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/huk-dsh/dsh-proxy-settings"
-  },
-  {
-    "owner": "yangdw2024",
-    "repo": "wbot-lab",
-    "description": "Local-first Windows WeChat group analytics, calendar reports and MCP",
-    "category": "agent-automation",
-    "tags": [
-      "agent-skill",
-      "analytics",
-      "local-first"
-    ],
-    "language": "Python",
-    "stars": 1,
-    "updatedAt": "2026-12-03T02:35:13Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/yangdw2024/wbot-lab"
-  },
-  {
-    "owner": "feiyuwsg",
-    "repo": "dsh-shiguang-handover",
-    "description": "给 AI 一副不会忘的骨架：交接三行、清单与白名单、一次体检。DeepSeek Harness plugin with three tools: init / handover / check.",
-    "category": "tools",
-    "tags": [],
-    "language": "JavaScript",
-    "stars": 0,
-    "updatedAt": "2026-12-02T19:43:33Z",
-    "status": "New",
-    "install": null,
-    "githubUrl": "https://github.com/feiyuwsg/dsh-shiguang-handover"
   }
 ]
